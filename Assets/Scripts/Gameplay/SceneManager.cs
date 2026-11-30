@@ -33,6 +33,11 @@ public class SceneManager : MonoBehaviour
     public VoiceReactiveSign narratorSpeaker2;
     public VoiceReactiveSign narratorSpeaker3;
 
+    [Header("First Visit - Timed speakers (optional; cue at 0 starts the line)")]
+    public List<VoiceSpeakerCue> narratorSpeakerCues1 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> narratorSpeakerCues2 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> narratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+
     [Header("First Visit - Item lists")]
     public List<GameObject> itemList1 = new List<GameObject>();
     public List<GameObject> itemList2 = new List<GameObject>();
@@ -75,6 +80,11 @@ public class SceneManager : MonoBehaviour
     public VoiceReactiveSign secondVisitNarratorSpeaker1;
     public VoiceReactiveSign secondVisitNarratorSpeaker2;
     public VoiceReactiveSign secondVisitNarratorSpeaker3;
+
+    [Header("Second Visit - Timed speakers (optional; cue at 0 starts the line)")]
+    public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
 
     [Header("Second Visit - Item lists")]
     public List<GameObject> secondVisitItemList1 = new List<GameObject>();
@@ -119,6 +129,11 @@ public class SceneManager : MonoBehaviour
     public VoiceReactiveSign thirdVisitNarratorSpeaker2;
     public VoiceReactiveSign thirdVisitNarratorSpeaker3;
 
+    [Header("Third Visit - Timed speakers (optional; cue at 0 starts the line)")]
+    public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+
     [Header("Third Visit - Item lists")]
     public List<GameObject> thirdVisitItemList1 = new List<GameObject>();
     public List<GameObject> thirdVisitItemList2 = new List<GameObject>();
@@ -161,6 +176,11 @@ public class SceneManager : MonoBehaviour
     public VoiceReactiveSign fourthVisitNarratorSpeaker1;
     public VoiceReactiveSign fourthVisitNarratorSpeaker2;
     public VoiceReactiveSign fourthVisitNarratorSpeaker3;
+
+    [Header("Fourth Visit - Timed speakers (optional; cue at 0 starts the line)")]
+    public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
 
     [Header("Fourth Visit - Item lists")]
     public List<GameObject> fourthVisitItemList1 = new List<GameObject>();
@@ -321,6 +341,7 @@ public class SceneManager : MonoBehaviour
                 return new VisitConfiguration(
                     new[] { narratorAudio1, narratorAudio2, narratorAudio3 },
                     new[] { narratorSpeaker1, narratorSpeaker2, narratorSpeaker3 },
+                    new[] { narratorSpeakerCues1, narratorSpeakerCues2, narratorSpeakerCues3 },
                     new[] { itemList1, itemList2, itemList3 },
                     nextScene,
                     new[] { firstVisitNarration1RevealObjects, firstVisitNarration2RevealObjects, firstVisitNarration3RevealObjects },
@@ -332,6 +353,7 @@ public class SceneManager : MonoBehaviour
                 return new VisitConfiguration(
                     new[] { secondVisitNarratorAudio1, secondVisitNarratorAudio2, secondVisitNarratorAudio3 },
                     new[] { secondVisitNarratorSpeaker1, secondVisitNarratorSpeaker2, secondVisitNarratorSpeaker3 },
+                    new[] { secondVisitNarratorSpeakerCues1, secondVisitNarratorSpeakerCues2, secondVisitNarratorSpeakerCues3 },
                     new[] { secondVisitItemList1, secondVisitItemList2, secondVisitItemList3 },
                     secondVisitNextScene,
                     new[] { secondVisitNarration1RevealObjects, secondVisitNarration2RevealObjects, secondVisitNarration3RevealObjects },
@@ -343,6 +365,7 @@ public class SceneManager : MonoBehaviour
                 return new VisitConfiguration(
                     new[] { thirdVisitNarratorAudio1, thirdVisitNarratorAudio2, thirdVisitNarratorAudio3 },
                     new[] { thirdVisitNarratorSpeaker1, thirdVisitNarratorSpeaker2, thirdVisitNarratorSpeaker3 },
+                    new[] { thirdVisitNarratorSpeakerCues1, thirdVisitNarratorSpeakerCues2, thirdVisitNarratorSpeakerCues3 },
                     new[] { thirdVisitItemList1, thirdVisitItemList2, thirdVisitItemList3 },
                     thirdVisitNextScene,
                     new[] { thirdVisitNarration1RevealObjects, thirdVisitNarration2RevealObjects, thirdVisitNarration3RevealObjects },
@@ -354,6 +377,7 @@ public class SceneManager : MonoBehaviour
                 return new VisitConfiguration(
                     new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3 },
                     new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3 },
+                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3 },
                     new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3 },
                     fourthVisitNextScene,
                     new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects },
@@ -365,6 +389,7 @@ public class SceneManager : MonoBehaviour
                 return new VisitConfiguration(
                     new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3 },
                     new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3 },
+                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3 },
                     new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3 },
                     fourthVisitNextScene,
                     new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects },
@@ -492,7 +517,10 @@ public class SceneManager : MonoBehaviour
             float narrationCompletedAt = Time.unscaledTime;
             if (narratorClip != null)
             {
-                yield return PlayNarratorAndWait(narratorClip, configuration.SpeakerSigns[step]);
+                yield return PlayNarratorAndWait(
+                    narratorClip,
+                    configuration.SpeakerSigns[step],
+                    configuration.SpeakerCues[step]);
                 narrationCompletedAt = Time.unscaledTime;
             }
 
@@ -595,7 +623,10 @@ public class SceneManager : MonoBehaviour
         }
     }
 
-    private IEnumerator PlayNarratorAndWait(AudioClip narratorClip, VoiceReactiveSign speakerSign)
+    private IEnumerator PlayNarratorAndWait(
+        AudioClip narratorClip,
+        VoiceReactiveSign defaultSpeaker,
+        List<VoiceSpeakerCue> speakerCues)
     {
         narrationSource.Stop();
         narrationSource.clip = narratorClip;
@@ -611,9 +642,18 @@ public class SceneManager : MonoBehaviour
         while (AudioSettings.dspTime < playbackStartTime)
             yield return null;
 
-        activeSpeakerSign = speakerSign;
-        if (activeSpeakerSign != null)
-            activeSpeakerSign.BeginSpeaking(narrationSource);
+        List<VoiceSpeakerCue> orderedCues = GetOrderedValidSpeakerCues(speakerCues, narratorClip.length);
+        SwitchActiveSpeaker(defaultSpeaker);
+
+        for (int i = 0; i < orderedCues.Count; i++)
+        {
+            VoiceSpeakerCue cue = orderedCues[i];
+            double cueTime = playbackStartTime + cue.startTime / Mathf.Max(Mathf.Abs(narrationSource.pitch), 0.01f);
+            while (AudioSettings.dspTime < cueTime)
+                yield return null;
+
+            SwitchActiveSpeaker(cue.speaker);
+        }
 
         while (AudioSettings.dspTime < playbackEndTime)
             yield return null;
@@ -621,9 +661,38 @@ public class SceneManager : MonoBehaviour
         while (narrationSource.isPlaying)
             yield return null;
 
+        SwitchActiveSpeaker(null);
+    }
+
+    private static List<VoiceSpeakerCue> GetOrderedValidSpeakerCues(
+        List<VoiceSpeakerCue> speakerCues,
+        float clipLength)
+    {
+        List<VoiceSpeakerCue> orderedCues = new List<VoiceSpeakerCue>();
+        if (speakerCues == null)
+            return orderedCues;
+
+        foreach (VoiceSpeakerCue cue in speakerCues)
+        {
+            if (cue != null && cue.startTime >= 0f && cue.startTime < clipLength)
+                orderedCues.Add(cue);
+        }
+
+        orderedCues.Sort((left, right) => left.startTime.CompareTo(right.startTime));
+        return orderedCues;
+    }
+
+    private void SwitchActiveSpeaker(VoiceReactiveSign nextSpeaker)
+    {
+        if (activeSpeakerSign == nextSpeaker)
+            return;
+
         if (activeSpeakerSign != null)
             activeSpeakerSign.EndSpeaking();
-        activeSpeakerSign = null;
+
+        activeSpeakerSign = nextSpeaker;
+        if (activeSpeakerSign != null)
+            activeSpeakerSign.BeginSpeaking(narrationSource);
     }
 
     private List<Interactive> GetStepItems(List<GameObject> objects)
@@ -674,6 +743,7 @@ public class SceneManager : MonoBehaviour
     {
         public readonly AudioClip[] NarratorClips;
         public readonly VoiceReactiveSign[] SpeakerSigns;
+        public readonly List<VoiceSpeakerCue>[] SpeakerCues;
         public readonly List<GameObject>[] ItemLists;
         public readonly string NextScene;
         public readonly List<GameObject>[] ObjectsToReveal;
@@ -685,6 +755,7 @@ public class SceneManager : MonoBehaviour
         public VisitConfiguration(
             AudioClip[] narratorClips,
             VoiceReactiveSign[] speakerSigns,
+            List<VoiceSpeakerCue>[] speakerCues,
             List<GameObject>[] itemLists,
             string nextScene,
             List<GameObject>[] objectsToReveal,
@@ -695,6 +766,7 @@ public class SceneManager : MonoBehaviour
         {
             NarratorClips = narratorClips;
             SpeakerSigns = speakerSigns;
+            SpeakerCues = speakerCues;
             ItemLists = itemLists;
             NextScene = nextScene;
             ObjectsToReveal = objectsToReveal;
@@ -703,6 +775,16 @@ public class SceneManager : MonoBehaviour
             ObjectsToHideAfterItemLists = objectsToHideAfterItemLists;
             QuestMarkers = questMarkers;
         }
+    }
+
+    [System.Serializable]
+    public class VoiceSpeakerCue
+    {
+        [Min(0f), Tooltip("Time in seconds from the start of this audio clip.")]
+        public float startTime;
+
+        [Tooltip("The character sign that speaks from this time onward. Leave empty for narrator/off-screen speech.")]
+        public VoiceReactiveSign speaker;
     }
 
     [System.Serializable]

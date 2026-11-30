@@ -187,6 +187,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -6689036041284674117, guid: 814d3b3ec983813408bf910b5a30499c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2036654642}
     - targetCorrespondingSourceObject: {fileID: -4555544064872135773, guid: 814d3b3ec983813408bf910b5a30499c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 149553773}
@@ -470,6 +473,21 @@ MonoBehaviour:
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 0}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2:
+  - startTime: 0
+    speaker: {fileID: 1035456635}
+  - startTime: 6
+    speaker: {fileID: 0}
+  - startTime: 14
+    speaker: {fileID: 1035456635}
+  narratorSpeakerCues3:
+  - startTime: 0
+    speaker: {fileID: 2014076255}
+  - startTime: 3.5
+    speaker: {fileID: 2036654642}
+  - startTime: 5
+    speaker: {fileID: 0}
   itemList1:
   - {fileID: 1867724512}
   itemList2: []
@@ -507,6 +525,9 @@ MonoBehaviour:
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1:
   - {fileID: 1867724512}
   secondVisitItemList2:
@@ -540,6 +561,9 @@ MonoBehaviour:
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
   thirdVisitItemList1: []
   thirdVisitItemList2: []
   thirdVisitItemList3: []
@@ -571,6 +595,9 @@ MonoBehaviour:
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
   fourthVisitItemList1: []
   fourthVisitItemList2: []
   fourthVisitItemList3: []
@@ -1725,13 +1752,68 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 07d2c4078d7fa354fab924e12ab5dde7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2014076255}
   m_SourcePrefab: {fileID: 100100000, guid: 07d2c4078d7fa354fab924e12ab5dde7, type: 3}
 --- !u!1 &2014076251 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07d2c4078d7fa354fab924e12ab5dde7, type: 3}
   m_PrefabInstance: {fileID: 2014076250}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &2014076254 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 07d2c4078d7fa354fab924e12ab5dde7, type: 3}
+  m_PrefabInstance: {fileID: 2014076250}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2014076255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014076251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b40b72c48a44c78f48621b34d4b985, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceReactiveSign
+  signVisual: {fileID: 2014076254}
+  maximumBounce: 0.12
+  maximumSwayDegrees: 5
+  maximumPitchTiltDegrees: 4
+  motionSpeed: 11
+  loudnessSensitivity: 12
+  minimumLoudness: 0.025
+  pitchSensitivity: 0.35
+  returnSpeed: 8
+--- !u!4 &2036654641 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: 814d3b3ec983813408bf910b5a30499c, type: 3}
+  m_PrefabInstance: {fileID: 149553767}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2036654642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 149553768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b40b72c48a44c78f48621b34d4b985, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceReactiveSign
+  signVisual: {fileID: 2036654641}
+  maximumBounce: 0.12
+  maximumSwayDegrees: 5
+  maximumPitchTiltDegrees: 4
+  motionSpeed: 11
+  loudnessSensitivity: 12
+  minimumLoudness: 0.025
+  pitchSensitivity: 0.35
+  returnSpeed: 8
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
