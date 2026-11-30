@@ -760,6 +760,9 @@ MonoBehaviour:
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 229361298}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2: []
+  narratorSpeakerCues3: []
   itemList1:
   - {fileID: 229361294}
   itemList2: []
@@ -792,6 +795,9 @@ MonoBehaviour:
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1: []
   secondVisitItemList2: []
   secondVisitItemList3: []
@@ -823,6 +829,9 @@ MonoBehaviour:
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
   thirdVisitItemList1: []
   thirdVisitItemList2: []
   thirdVisitItemList3: []
@@ -854,6 +863,9 @@ MonoBehaviour:
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
   fourthVisitItemList1: []
   fourthVisitItemList2: []
   fourthVisitItemList3: []
