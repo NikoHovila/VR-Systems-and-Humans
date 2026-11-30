@@ -1911,6 +1911,64 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd68f027e715c44aa8d097000d4cccfb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: CardboardSamples::CardboardStartup
+--- !u!1001 &1064682976
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.104376
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.49816203
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.365179
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+      propertyPath: m_Name
+      value: hunterkneel
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8391222552659086748, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6f896cb889fcb45429f92e8aad1297b4, type: 3}
 --- !u!1 &1176109249 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5851830814067682457, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
@@ -2866,3 +2924,4 @@ SceneRoots:
   - {fileID: 1030714208}
   - {fileID: 1275611955}
   - {fileID: 528731137}
+  - {fileID: 1064682976}
