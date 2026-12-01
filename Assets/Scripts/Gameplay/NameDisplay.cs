@@ -54,13 +54,14 @@ public class NameDisplay : MonoBehaviour
         }
 
         ObjectName objectName = hit.collider.GetComponentInParent<ObjectName>();
-        if (objectName == null || string.IsNullOrWhiteSpace(objectName.DisplayName))
+        string label = objectName != null ? objectName.DisplayName : null;
+        if (string.IsNullOrWhiteSpace(label))
         {
             ClearDisplayedName();
             return;
         }
 
-        nameText.text = objectName.DisplayName;
+        nameText.text = label;
         SetCrosshairVisible(false);
     }
 

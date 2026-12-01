@@ -109,7 +109,7 @@ public class BasketballGameManager : MonoBehaviour
         if (confettiEffect != null) confettiEffect.Play();
         if (audioSource != null && correctSound != null) audioSource.PlayOneShot(correctSound);
 
-        string msg = LanguageManager.CurrentLanguage == "FI" ? "Oikein!" : "Correct!";
+        string msg = LanguageManager.Text("quiz.correct");
         StartCoroutine(ShowFeedback(msg, correctColor));
     }
 
@@ -117,9 +117,7 @@ public class BasketballGameManager : MonoBehaviour
     {
         if (audioSource != null && wrongSound != null) audioSource.PlayOneShot(wrongSound);
 
-        string msg = LanguageManager.CurrentLanguage == "FI"
-            ? "Väärin, oikea vastaus on " + correctAnswer
-            : "Wrong, the correct answer is " + correctAnswer;
+        string msg = string.Format(LanguageManager.Text("quiz.wrong"), correctAnswer);
 
         StartCoroutine(ShowFeedback(msg, wrongColor));
     }
@@ -163,9 +161,7 @@ public class BasketballGameManager : MonoBehaviour
 
     private void ShowCompletionText()
     {
-        questionText.text = LanguageManager.CurrentLanguage == "FI"
-            ? "Voit jatkaa seuraavaan huoneeseen"
-            : "You can continue to the next room";
+        questionText.text = LanguageManager.Text("quiz.nextRoom");
         questionText.color = Color.yellow;
         if (feedbackLight != null) feedbackLight.color = Color.yellow;
     }

@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d416ea1cdac5496b95733518a4def0d6, type: 3}
+  m_Name: Finnish
+  m_EditorClassIdentifier: Assembly-CSharp::StoryLanguage
+  code: FI
+  nativeName: Suomi
+  entries:
+  - key: Altar
+    text: "Alttari"
+  - key: Axe
+    text: "Kirves"
+  - key: Barrel
+    text: "Tynnyri"
+  - key: Box
+    text: "Laatikko"
+  - key: Broom
+    text: "Luuta"
+  - key: Bush
+    text: "Pensas"
+  - key: Candle
+    text: "Kynttilä"
+  - key: Caudron
+    text: "Pata"
+  - key: Chair
+    text: "Tuoli"
+  - key: Cup
+    text: "Kuppi"
+  - key: Cupboard
+    text: "Kaappi"
+  - key: Curtain
+    text: "Verho"
+  - key: Door
+    text: "Ovi"
+  - key: Firewood
+    text: "Polttopuut"
+  - key: Flowers
+    text: "Kukat"
+  - key: Minecart
+    text: "Kaivosvaunu"
+  - key: Pickaxe
+    text: "Hakku"
+  - key: Pigeon
+    text: "Kyyhkynen"
+  - key: Pipe
+    text: "Putki"
+  - key: Rock
+    text: "Kivi"
+  - key: Roof
+    text: "Katto"
+  - key: Sack
+    text: "Säkki"
+  - key: Shelf
+    text: "Hylly"
+  - key: Table
+    text: "Pöytä"
+  - key: Tree
+    text: "Puu"
+  - key: Well
+    text: "Kaivo"
+  - key: Window
+    text: "Ikkuna"
+  - key: menu.choose
+    text: "Valitse kieli"
+  - key: menu.enter
+    text: "Astu linnanpihalle"
+  - key: menu.more
+    text: "Lisää kieliä"
+  - key: menu.gazeHint
+    text: "Katso painiketta, kunnes viiva täyttyy."
+  - key: menu.pointerHint
+    text: "Aloita valitsemalla kieli."
+  - key: menu.play
+    text: "Pelaa"
+  - key: menu.twist
+    text: "Näin käytät Twister-ohjaimia"
+  - key: game.reset
+    text: "NOLLAA"
+  - key: quiz.correct
+    text: "Oikein!"
+  - key: quiz.wrong
+    text: "Väärin, oikea vastaus on {0}"
+  - key: quiz.nextRoom
+    text: "Voit jatkaa seuraavaan huoneeseen"
+  - key: weight.target
+    text: "Tavoitepaino: {0} {1} {2}"
+  - key: weight.current
+    text: "Nykyinen paino: {0}"
+  - key: weight.complete
+    text: "Onneksi olkoon! Saavutit tavoitteen ja voit jatkaa!"
+  - key: performance.readout
+    text: "FPS: {0:F0}\nRuutuaika: {1:F1} ms\nTavoite: {2}\nNäyttö: {3} Hz"

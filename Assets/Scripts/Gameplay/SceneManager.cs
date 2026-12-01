@@ -215,6 +215,19 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> fourthVisitItemList2HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList3HideObjects = new List<GameObject>();
 
+    [System.Serializable]
+    private class NarrationOverride
+    {
+        public string languageCode;
+        public AudioClip originalClip;
+        public AudioClip translatedClip;
+        [Tooltip("Optional speaker changes timed for this recording. An empty list uses the scene's existing cues.")]
+        public List<VoiceSpeakerCue> speakerCues = new List<VoiceSpeakerCue>();
+    }
+
+    [Header("Optional translated narration")]
+    [SerializeField] private List<NarrationOverride> narrationOverrides = new List<NarrationOverride>();
+
     private readonly HashSet<Interactive> trackedItems = new HashSet<Interactive>();
     private readonly HashSet<Interactive> currentStepItems = new HashSet<Interactive>();
     private readonly HashSet<Interactive> interactedItems = new HashSet<Interactive>();
@@ -517,10 +530,14 @@ public class SceneManager : MonoBehaviour
             float narrationCompletedAt = Time.unscaledTime;
             if (narratorClip != null)
             {
+                var translation = narrationOverrides.Find(entry => entry != null &&
+                    entry.originalClip == narratorClip && entry.translatedClip != null &&
+                    string.Equals(entry.languageCode, LanguageManager.CurrentLanguage, System.StringComparison.OrdinalIgnoreCase));
                 yield return PlayNarratorAndWait(
-                    narratorClip,
+                    translation != null ? translation.translatedClip : narratorClip,
                     configuration.SpeakerSigns[step],
-                    configuration.SpeakerCues[step]);
+                    translation != null && translation.speakerCues.Count > 0
+                        ? translation.speakerCues : configuration.SpeakerCues[step]);
                 narrationCompletedAt = Time.unscaledTime;
             }
 

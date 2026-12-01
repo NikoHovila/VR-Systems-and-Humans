@@ -17,18 +17,32 @@
 //-----------------------------------------------------------------------
 
 using Google.XR.Cardboard;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.XR.Management;
 
 /// <summary>
 /// Initializes Cardboard XR Plugin.
 /// </summary>
 public class CardboardStartup : MonoBehaviour
 {
+    private bool viewerReady;
     /// <summary>
     /// Start is called before the first frame update.
     /// </summary>
-    public void Start()
+    public IEnumerator Start()
     {
+        if (Application.isEditor || !Application.isMobilePlatform)
+        {
+            enabled = false;
+            yield break;
+        }
+
+        // The two calibration scenes start XR asynchronously when the book opens.
+        while (!(XRGeneralSettings.Instance?.Manager?.activeLoader is Google.XR.Cardboard.XRLoader))
+            yield return null;
+
+        viewerReady = true;
         // Configures the app to not shut down the screen and sets the brightness to maximum.
         // Brightness control is expected to work only in iOS, see:
         // https://docs.unity3d.com/ScriptReference/Screen-brightness.html.
@@ -47,6 +61,7 @@ public class CardboardStartup : MonoBehaviour
     /// </summary>
     public void Update()
     {
+        if (!viewerReady) return;
         if (Api.IsGearButtonPressed)
         {
             Api.ScanDeviceParams();

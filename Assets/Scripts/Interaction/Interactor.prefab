@@ -460,6 +460,7 @@ GameObject:
   - component: {fileID: 1606108879181458287}
   - component: {fileID: 1150892096849514912}
   - component: {fileID: 7590036517714070249}
+  - component: {fileID: 7590036517714100250}
   m_Layer: 0
   m_Name: GTHoldText
   m_TagString: Untagged
@@ -1750,3 +1751,16 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &7590036517714100250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4140221304431300491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2db72c94d30a2964eb9181f7037ee1bf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: game.reset

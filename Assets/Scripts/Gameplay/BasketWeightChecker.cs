@@ -51,7 +51,6 @@ public class BasketWeightChecker : MonoBehaviour
     private List<Rigidbody> objectsInBasket = new List<Rigidbody>();
     private bool isWinSequenceRunning = false;
 
-    private bool IsFinnish => LanguageManager.CurrentLanguage == "FI";
 
     void Start()
     {
@@ -198,13 +197,11 @@ public class BasketWeightChecker : MonoBehaviour
         if (targetText != null)
         {
             string symbol = isAdditionQuestion ? "+" : "×";
-            targetText.text = IsFinnish
-                ? $"Tavoitepaino: {lastFactorA} {symbol} {lastFactorB}"
-                : $"Target weight: {lastFactorA} {symbol} {lastFactorB}";
+            targetText.text = string.Format(LanguageManager.Text("weight.target"), lastFactorA, symbol, lastFactorB);
         }
 
         if (currentText != null)
-            currentText.text = IsFinnish ? "Tämänhetkinen paino: 0" : "Current weight: 0";
+            currentText.text = string.Format(LanguageManager.Text("weight.current"), 0);
 
         if (basketLight != null)
             basketLight.enabled = false;
@@ -251,7 +248,7 @@ public class BasketWeightChecker : MonoBehaviour
         int roundedWeight = Mathf.RoundToInt(totalWeight);
         
         if (currentText != null)
-            currentText.text = (IsFinnish ? "Tämänhetkinen paino: " : "Current weight: ") + roundedWeight;
+            currentText.text = string.Format(LanguageManager.Text("weight.current"), roundedWeight);
 
         if (Mathf.Abs(totalWeight - targetWeight) < tolerance)
         {
@@ -270,9 +267,7 @@ public class BasketWeightChecker : MonoBehaviour
                 objectsInBasket.Clear();
 
                 if (targetText != null)
-                    targetText.text = IsFinnish
-                        ? "Onnea! Saavutit tavoitteen! Voit nyt edetä!"
-                        : "Congratulations! You reached the target! You can now continue!";
+                    targetText.text = LanguageManager.Text("weight.complete");
                 if (currentText != null)
                     currentText.text = $"";
 
@@ -284,7 +279,7 @@ public class BasketWeightChecker : MonoBehaviour
                 audioSource.PlayOneShot(correctSound);
 
             if (currentText != null)
-                currentText.text = IsFinnish ? "Oikein!" : "Correct!";
+                currentText.text = LanguageManager.Text("quiz.correct");
 
             CancelInvoke(nameof(StartNextRound));
             Invoke(nameof(StartNextRound), correctTextDuration);

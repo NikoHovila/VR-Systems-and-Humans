@@ -4,13 +4,15 @@ using TMPro;
 
 public class MenuButton : Interactive
 {
-    public enum ButtonAction { HideMenu, SetLanguageFI, SetLanguageEN }
+    // Keep the first three values for scenes saved with the original menu.
+    public enum ButtonAction { HideMenu, SetLanguageFI, SetLanguageEN, SetLanguage }
     public ButtonAction action;
     public GameObject menuCanvas;
     public CameraInteract cameraInteract;
 
     [Header("Kielikorostus")]
-    public string thisLanguage; // kirjoita "FI" tai "EN" Inspectorissa
+    [Tooltip("Code from a StoryBook language asset.")]
+    public string thisLanguage;
     public Color selectedColor = Color.yellow;
     public Color normalColor = Color.white;
 
@@ -56,10 +58,11 @@ public class MenuButton : Interactive
                     cameraInteract.SetNormalLayer();
                 break;
             case ButtonAction.SetLanguageFI:
-                LanguageManager.SetLanguage("FI");
-                break;
             case ButtonAction.SetLanguageEN:
-                LanguageManager.SetLanguage("EN");
+            case ButtonAction.SetLanguage:
+                string code = string.IsNullOrEmpty(thisLanguage)
+                    ? (action == ButtonAction.SetLanguageFI ? "FI" : "EN") : thisLanguage;
+                LanguageManager.SetLanguage(code);
                 break;
         }
     }

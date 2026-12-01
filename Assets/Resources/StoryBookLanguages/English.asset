@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d416ea1cdac5496b95733518a4def0d6, type: 3}
+  m_Name: English
+  m_EditorClassIdentifier: Assembly-CSharp::StoryLanguage
+  code: EN
+  nativeName: English
+  entries:
+  - key: Altar
+    text: "Altar"
+  - key: Axe
+    text: "Axe"
+  - key: Barrel
+    text: "Barrel"
+  - key: Box
+    text: "Box"
+  - key: Broom
+    text: "Broom"
+  - key: Bush
+    text: "Bush"
+  - key: Candle
+    text: "Candle"
+  - key: Caudron
+    text: "Cauldron"
+  - key: Chair
+    text: "Chair"
+  - key: Cup
+    text: "Cup"
+  - key: Cupboard
+    text: "Cupboard"
+  - key: Curtain
+    text: "Curtain"
+  - key: Door
+    text: "Door"
+  - key: Firewood
+    text: "Firewood"
+  - key: Flowers
+    text: "Flowers"
+  - key: Minecart
+    text: "Minecart"
+  - key: Pickaxe
+    text: "Pickaxe"
+  - key: Pigeon
+    text: "Pigeon"
+  - key: Pipe
+    text: "Pipe"
+  - key: Rock
+    text: "Rock"
+  - key: Roof
+    text: "Roof"
+  - key: Sack
+    text: "Sack"
+  - key: Shelf
+    text: "Shelf"
+  - key: Table
+    text: "Table"
+  - key: Tree
+    text: "Tree"
+  - key: Well
+    text: "Well"
+  - key: Window
+    text: "Window"
+  - key: menu.choose
+    text: "Choose your language"
+  - key: menu.enter
+    text: "Enter the courtyard"
+  - key: menu.more
+    text: "More languages"
+  - key: menu.gazeHint
+    text: "Look at a button until the line fills."
+  - key: menu.pointerHint
+    text: "Select a language to begin."
+  - key: menu.play
+    text: "Play"
+  - key: menu.twist
+    text: "How to use Twisters"
+  - key: game.reset
+    text: "RESET"
+  - key: quiz.correct
+    text: "Correct!"
+  - key: quiz.wrong
+    text: "Wrong, the correct answer is {0}"
+  - key: quiz.nextRoom
+    text: "You can continue to the next room"
+  - key: weight.target
+    text: "Target weight: {0} {1} {2}"
+  - key: weight.current
+    text: "Current weight: {0}"
+  - key: weight.complete
+    text: "Congratulations! You reached the target! You can now continue!"
+  - key: performance.readout
+    text: "FPS: {0:F0}\nFrame time: {1:F1} ms\nTarget: {2}\nScreen: {3} Hz"

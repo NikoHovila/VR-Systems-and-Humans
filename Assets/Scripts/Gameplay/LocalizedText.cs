@@ -3,6 +3,9 @@ using TMPro;
 
 public class LocalizedText : MonoBehaviour
 {
+    [Tooltip("Key in the StoryBookLanguages assets.")]
+    public string localizationKey;
+    [Header("Fallback for older scenes")]
     [TextArea]
     public string textFI;
     [TextArea]
@@ -21,13 +24,9 @@ public class LocalizedText : MonoBehaviour
 
     void UpdateText()
     {
-        string text = LanguageManager.CurrentLanguage == "FI" ? textFI : textEN;
-
-        // Kokeilee ensin UI-tekstiä, sitten 3D-tekstiä
-        var tmpUI = GetComponent<TextMeshProUGUI>();
-        if (tmpUI != null) { tmpUI.text = text; return; }
-
-        var tmp3D = GetComponent<TextMeshPro>();
-        if (tmp3D != null) { tmp3D.text = text; return; }
+        var label = GetComponent<TMP_Text>();
+        if (label == null) return;
+        string fallback = LanguageManager.CurrentLanguage == "FI" && !string.IsNullOrEmpty(textFI) ? textFI : textEN;
+        label.text = LanguageManager.Text(localizationKey, fallback);
     }
 }
