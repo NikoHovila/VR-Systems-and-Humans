@@ -685,6 +685,11 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  narrationOverrides:
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: c124ff278d1a8ba4ca833a62a66d080a, type: 3}
+    translatedClip: {fileID: 8300000, guid: 5d2c9d2e800cc924a9c89ead64f57c05, type: 3}
+    speakerCues: []
 --- !u!4 &516985107
 Transform:
   m_ObjectHideFlags: 0

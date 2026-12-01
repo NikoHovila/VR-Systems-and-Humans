@@ -764,6 +764,39 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  narrationOverrides:
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 2e2fbdaa5b49dc14791880c7567ff7a4, type: 3}
+    translatedClip: {fileID: 8300000, guid: 867b03be2b82a5b42bfff85646bcecac, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: b3ee07a6244d76e4da3744d2320c53bc, type: 3}
+    translatedClip: {fileID: 8300000, guid: 6cfde8de5a4edd945862dd6f89e887c8, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 98fca8c847f34cf449eab49e1088bafb, type: 3}
+    translatedClip: {fileID: 8300000, guid: 371e64f4856707c488e070cc32fecedb, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 909c28ddbd9eb8c4b86a81b359c1098e, type: 3}
+    translatedClip: {fileID: 8300000, guid: 58a1ce98f346b3e47b60cd833863bfc3, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: f3ae4e2b00077d54ea686f62cf92d4b0, type: 3}
+    translatedClip: {fileID: 8300000, guid: 31882a8c44ec79040809b9b6196effd5, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: bdbf91c71e2bebb478d1f962b9b8cec6, type: 3}
+    translatedClip: {fileID: 8300000, guid: 34cef0692f1edac41ae6c52fc4885b69, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: f5056b2a000660949a26c4156f42908f, type: 3}
+    translatedClip: {fileID: 8300000, guid: 82d399050d8dc8b4ab6da50466c2acbe, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: fd3606554ffacf44ea4369b78b881f2b, type: 3}
+    translatedClip: {fileID: 8300000, guid: cfe58bb739abaf04fa7b622d4a8de88f, type: 3}
+    speakerCues: []
 --- !u!4 &516985107
 Transform:
   m_ObjectHideFlags: 0

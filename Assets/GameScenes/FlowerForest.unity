@@ -10513,6 +10513,9 @@ MonoBehaviour:
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 0}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2: []
+  narratorSpeakerCues3: []
   itemList1:
   - {fileID: 7156556218609971068}
   - {fileID: 2002622432446091850}
@@ -10578,6 +10581,9 @@ MonoBehaviour:
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1: []
   secondVisitItemList2:
   - {fileID: 835730025}
@@ -10611,6 +10617,9 @@ MonoBehaviour:
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
   thirdVisitItemList1: []
   thirdVisitItemList2: []
   thirdVisitItemList3: []
@@ -10642,6 +10651,9 @@ MonoBehaviour:
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
   fourthVisitItemList1: []
   fourthVisitItemList2: []
   fourthVisitItemList3: []
@@ -10667,6 +10679,27 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  narrationOverrides:
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 2c74c6d632a38c844a21a5c44afc7672, type: 3}
+    translatedClip: {fileID: 8300000, guid: 642ee9a020a0bf14aafc6d06aecb475c, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 4b7ba46c738a5284eb825f9db62746fd, type: 3}
+    translatedClip: {fileID: 8300000, guid: 5d46aedfa904a1a49b8ac2544c72b018, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: cf193bdf673880145a86a8ab29b85171, type: 3}
+    translatedClip: {fileID: 8300000, guid: 77fee1efcaafe29469d1a981b8919a78, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 098a35ad86c16fb4c81090d7649f6088, type: 3}
+    translatedClip: {fileID: 8300000, guid: 518ea453cb940d34195592ddc3a137fd, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 5128b823a7ecd39459cfff82721163ba, type: 3}
+    translatedClip: {fileID: 8300000, guid: 3fb93991c7f45b94eb47ee6bafc7211c, type: 3}
+    speakerCues: []
 --- !u!4 &516985107
 Transform:
   m_ObjectHideFlags: 0
@@ -25219,6 +25252,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Altar
+  localizationKey: 
 --- !u!64 &1210543463
 MeshCollider:
   m_ObjectHideFlags: 0

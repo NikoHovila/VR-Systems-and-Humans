@@ -581,6 +581,19 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  narrationOverrides:
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 96c1cfa10303884479bcfc39a7cb55cc, type: 3}
+    translatedClip: {fileID: 8300000, guid: dc62277405a93e948b3e0f344fd12719, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: d9839744bffd1f74dae9c591f1f97b32, type: 3}
+    translatedClip: {fileID: 8300000, guid: 1c3e5b403a1b13f4987be1f203f86739, type: 3}
+    speakerCues: []
+  - languageCode: FI
+    originalClip: {fileID: 8300000, guid: 2285e10fd3b305e458cbd8424ac88989, type: 3}
+    translatedClip: {fileID: 8300000, guid: ab374cc8bb007f74bb7463a9ff92ba3d, type: 3}
+    speakerCues: []
 --- !u!4 &516985107
 Transform:
   m_ObjectHideFlags: 0
