@@ -853,6 +853,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: witch_prop_set
       objectReference: {fileID: 0}
+    - target: {fileID: -6689036041284674117, guid: 2e305ba2663165a48b8f53cc176933a6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -5914128390417037359, guid: 2e305ba2663165a48b8f53cc176933a6, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 1
@@ -1652,6 +1656,10 @@ PrefabInstance:
     - target: {fileID: -6689036041284674117, guid: 9ce1c108d0aff7c459b6e84c78f2872c, type: 3}
       propertyPath: m_Name
       value: cauldron_stylised
+      objectReference: {fileID: 0}
+    - target: {fileID: -6689036041284674117, guid: 9ce1c108d0aff7c459b6e84c78f2872c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -6458264091920585885, guid: 9ce1c108d0aff7c459b6e84c78f2872c, type: 3}
       propertyPath: m_ScaleInLightmap
