@@ -72,7 +72,7 @@ MonoBehaviour:
   - key: menu.choose
     text: Valitse kieli
   - key: menu.enter
-    text: Aloita Peli
+    text: Astu linnanpihalle
   - key: menu.more
     text: "Lis\xE4\xE4 kieli\xE4"
   - key: menu.gazeHint
@@ -99,3 +99,5 @@ MonoBehaviour:
     text: Onneksi olkoon! Saavutit tavoitteen ja voit jatkaa!
   - key: performance.readout
     text: "FPS: {0:F0}\nRuutuaika: {1:F1} ms\nTavoite: {2}\nN\xE4ytt\xF6: {3} Hz"
+  - key: Replay narration
+    text: Toista kerronta

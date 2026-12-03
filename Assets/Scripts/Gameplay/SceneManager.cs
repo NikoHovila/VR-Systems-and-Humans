@@ -225,6 +225,10 @@ public class SceneManager : MonoBehaviour
         public List<VoiceSpeakerCue> speakerCues = new List<VoiceSpeakerCue>();
     }
 
+    [Header("Narration replay")]
+    [Tooltip("Assign an object with an Interactive component. Interacting with it replays the latest narration.")]
+    [SerializeField] private GameObject replayNarrationObject;
+
     [Header("Optional translated narration")]
     [SerializeField] private List<NarrationOverride> narrationOverrides = new List<NarrationOverride>();
 
@@ -233,6 +237,16 @@ public class SceneManager : MonoBehaviour
     private readonly HashSet<Interactive> interactedItems = new HashSet<Interactive>();
     private AudioSource narrationSource;
     private VoiceReactiveSign activeSpeakerSign;
+    private Interactive replayNarrationInteractable;
+    private AudioClip lastNarrationClip;
+    private VoiceReactiveSign lastNarrationSpeaker;
+    private List<VoiceSpeakerCue> lastNarrationSpeakerCues;
+    private GameObject activeQuestMarker;
+    private float questMarkerDelayStartedAt;
+    private bool questMarkerWaitingForReplay;
+    private bool narrationPlaybackActive;
+    private bool replayNarrationRequested;
+    private bool replayCoroutineRunning;
 
     public int CurrentVisitNumber { get; private set; }
 
@@ -285,6 +299,7 @@ public class SceneManager : MonoBehaviour
     {
         HideAllQuestMarkers();
         PrepareItemLists();
+        PrepareNarrationReplay();
 
         Scene currentScene = UnitySceneManager.GetActiveScene();
         CurrentVisitNumber = RecordSceneVisit(currentScene);
@@ -303,6 +318,9 @@ public class SceneManager : MonoBehaviour
             if (item != null)
                 item.Interacted -= OnItemInteracted;
         }
+
+        if (replayNarrationInteractable != null)
+            replayNarrationInteractable.Interacted -= OnReplayNarrationInteracted;
     }
 
     public static int GetVisitCount(Scene scene)
@@ -425,6 +443,22 @@ public class SceneManager : MonoBehaviour
         }
     }
 
+    private void PrepareNarrationReplay()
+    {
+        if (replayNarrationObject == null)
+            return;
+
+        replayNarrationInteractable = replayNarrationObject.GetComponent<Interactive>();
+        if (replayNarrationInteractable == null)
+        {
+            Debug.LogError($"SceneManager: Replay narration object '{replayNarrationObject.name}' has no Interactive component.", replayNarrationObject);
+            return;
+        }
+
+        replayNarrationInteractable.Interacted += OnReplayNarrationInteracted;
+        replayNarrationInteractable.SetInteractable(true);
+    }
+
     private void PrepareItemLists()
     {
         foreach (List<GameObject> list in GetAllItemLists())
@@ -524,21 +558,30 @@ public class SceneManager : MonoBehaviour
             AudioClip narratorClip = configuration.NarratorClips[step];
             QuestMarkerSetting questSetting = configuration.QuestMarkers[step];
             GameObject questMarker = questSetting != null ? questSetting.markerObject : null;
+            activeQuestMarker = questMarker;
+            questMarkerDelayStartedAt = Time.unscaledTime;
+            questMarkerWaitingForReplay = false;
             if (questMarker != null)
                 questMarker.SetActive(false);
 
-            float narrationCompletedAt = Time.unscaledTime;
             if (narratorClip != null)
             {
                 var translation = narrationOverrides.Find(entry => entry != null &&
                     entry.originalClip == narratorClip && entry.translatedClip != null &&
                     string.Equals(entry.languageCode, LanguageManager.CurrentLanguage, System.StringComparison.OrdinalIgnoreCase));
+                AudioClip clipToPlay = translation != null ? translation.translatedClip : narratorClip;
+                List<VoiceSpeakerCue> speakerCues = translation != null && translation.speakerCues.Count > 0
+                    ? translation.speakerCues : configuration.SpeakerCues[step];
+                lastNarrationClip = clipToPlay;
+                lastNarrationSpeaker = configuration.SpeakerSigns[step];
+                lastNarrationSpeakerCues = speakerCues;
+
                 yield return PlayNarratorAndWait(
-                    translation != null ? translation.translatedClip : narratorClip,
-                    configuration.SpeakerSigns[step],
-                    translation != null && translation.speakerCues.Count > 0
-                        ? translation.speakerCues : configuration.SpeakerCues[step]);
-                narrationCompletedAt = Time.unscaledTime;
+                    clipToPlay,
+                    lastNarrationSpeaker,
+                    speakerCues);
+                yield return WaitForReplayNarration();
+                questMarkerDelayStartedAt = Time.unscaledTime;
             }
 
             RevealObjects(configuration.ObjectsToReveal[step]);
@@ -591,7 +634,8 @@ public class SceneManager : MonoBehaviour
                         {
                             if (interactedItems.Contains(questTarget))
                                 questMarker.SetActive(false);
-                            else if (Time.unscaledTime - narrationCompletedAt >= QuestMarkerDelaySeconds)
+                            else if (!questMarkerWaitingForReplay &&
+                                Time.unscaledTime - questMarkerDelayStartedAt >= QuestMarkerDelaySeconds)
                                 questMarker.SetActive(true);
                         }
 
@@ -611,6 +655,8 @@ public class SceneManager : MonoBehaviour
 
             RevealObjects(configuration.ObjectsToRevealAfterItemLists[step]);
             HideObjects(configuration.ObjectsToHideAfterItemLists[step]);
+            yield return WaitForReplayNarration();
+            activeQuestMarker = null;
         }
 
         LoadNextScene(configuration.NextScene);
@@ -645,6 +691,7 @@ public class SceneManager : MonoBehaviour
         VoiceReactiveSign defaultSpeaker,
         List<VoiceSpeakerCue> speakerCues)
     {
+        narrationPlaybackActive = true;
         narrationSource.Stop();
         narrationSource.clip = narratorClip;
         narrationSource.loop = false;
@@ -679,7 +726,53 @@ public class SceneManager : MonoBehaviour
             yield return null;
 
         SwitchActiveSpeaker(null);
+        narrationPlaybackActive = false;
     }
+
+    private void OnReplayNarrationInteracted(Interactive item)
+    {
+        if (lastNarrationClip == null)
+            return;
+
+        questMarkerWaitingForReplay = true;
+        if (activeQuestMarker != null)
+            activeQuestMarker.SetActive(false);
+
+        if (narrationPlaybackActive)
+        {
+            replayNarrationRequested = true;
+            return;
+        }
+
+        replayNarrationRequested = true;
+        if (!replayCoroutineRunning)
+            StartCoroutine(WaitForReplayNarration());
+    }
+
+    private IEnumerator WaitForReplayNarration()
+    {
+        while (narrationPlaybackActive || replayCoroutineRunning)
+            yield return null;
+
+        replayCoroutineRunning = true;
+        bool replayedNarration = false;
+        while (replayNarrationRequested && lastNarrationClip != null)
+        {
+            replayNarrationRequested = false;
+            replayedNarration = true;
+            yield return PlayNarratorAndWait(
+                lastNarrationClip,
+                lastNarrationSpeaker,
+                lastNarrationSpeakerCues);
+        }
+        if (replayedNarration)
+        {
+            questMarkerDelayStartedAt = Time.unscaledTime;
+            questMarkerWaitingForReplay = false;
+        }
+        replayCoroutineRunning = false;
+    }
+
 
     private static List<VoiceSpeakerCue> GetOrderedValidSpeakerCues(
         List<VoiceSpeakerCue> speakerCues,

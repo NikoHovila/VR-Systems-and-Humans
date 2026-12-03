@@ -372,6 +372,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Bush
+  localizationKey: 
 --- !u!64 &315074073
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -537,6 +538,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Flowers
+  localizationKey: 
 --- !u!64 &473192139
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -891,6 +893,7 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  replayNarrationObject: {fileID: 1937741643}
   narrationOverrides:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 46158528e7349c842aa026145b8eb0bb, type: 3}
@@ -1018,6 +1021,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pigeon
+  localizationKey: 
 --- !u!1001 &576189436
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1175,6 +1179,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Well
+  localizationKey: 
 --- !u!4 &576189440 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -7692362500325888285, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
@@ -1246,6 +1251,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Bush
+  localizationKey: 
 --- !u!64 &749169214
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1314,6 +1320,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Door
+  localizationKey: 
 --- !u!64 &786705083
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1888,6 +1895,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pigeon
+  localizationKey: 
 --- !u!1 &1041115594
 GameObject:
   m_ObjectHideFlags: 0
@@ -2191,6 +2199,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pigeon
+  localizationKey: 
 --- !u!850595691 &1347003812
 LightingSettings:
   m_ObjectHideFlags: 0
@@ -2475,6 +2484,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pigeon
+  localizationKey: 
 --- !u!64 &1585663653
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2586,6 +2596,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2761659615475250749, guid: cbedd542f0f5eec47aa08311f42b5009, type: 3}
   m_PrefabInstance: {fileID: 1885152154}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1937741643 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+  m_PrefabInstance: {fileID: 3729708521952672602}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2003419598 stripped
 GameObject:
@@ -2869,6 +2884,63 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8219656459118422572, guid: 3f5effe2d66beab4eba253148eea444d, type: 3}
   m_PrefabInstance: {fileID: 592494997357849499}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3729708521952672602
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9093895
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.4026847
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_Name
+      value: mesh
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2887,3 +2959,4 @@ SceneRoots:
   - {fileID: 1030714208}
   - {fileID: 1275611955}
   - {fileID: 528731137}
+  - {fileID: 3729708521952672602}
