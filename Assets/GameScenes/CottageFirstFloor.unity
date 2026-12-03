@@ -1102,7 +1102,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!1 &638039993
 GameObject:
@@ -1266,7 +1266,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!136 &656448480
 CapsuleCollider:
@@ -1444,7 +1444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!65 &681653927
 BoxCollider:
@@ -1584,7 +1584,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!65 &824513593
 BoxCollider:
@@ -1845,7 +1845,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!135 &930538544
 SphereCollider:
@@ -3424,7 +3424,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!65 &1867724514
 BoxCollider:

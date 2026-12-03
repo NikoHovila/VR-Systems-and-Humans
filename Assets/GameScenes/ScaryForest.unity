@@ -1172,7 +1172,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!64 &1696419588
 MeshCollider:
@@ -1307,7 +1307,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
   interactModeOverride: 0
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
 --- !u!65 &1867724514
 BoxCollider:
