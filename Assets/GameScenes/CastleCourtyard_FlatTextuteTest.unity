@@ -514,7 +514,7 @@ PrefabInstance:
     - target: {fileID: -6836549964862787309, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 991556aba09d7ff48acc66c40e9ec821, type: 2}
+      objectReference: {fileID: 982367454273878323, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
     - target: {fileID: -6689036041284674117, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: m_Name
       value: castle_courtyard_snow_whites_wishing_well
@@ -522,7 +522,7 @@ PrefabInstance:
     - target: {fileID: -3050357849850861307, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 991556aba09d7ff48acc66c40e9ec821, type: 2}
+      objectReference: {fileID: 982367454273878323, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
     - target: {fileID: 1230940070388021993, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: m_LocalPosition.y
       value: -3288
@@ -534,11 +534,11 @@ PrefabInstance:
     - target: {fileID: 1763637079543395878, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 991556aba09d7ff48acc66c40e9ec821, type: 2}
+      objectReference: {fileID: 982367454273878323, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
     - target: {fileID: 2250671389130370857, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 991556aba09d7ff48acc66c40e9ec821, type: 2}
+      objectReference: {fileID: 982367454273878323, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
     - target: {fileID: 2774220344278030320, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.48
@@ -1596,11 +1596,142 @@ MonoBehaviour:
   narratorAudio1: {fileID: 8300000, guid: 7a6232206642e3440ada3dae6bc546cc, type: 3}
   narratorAudio2: {fileID: 0}
   narratorAudio3: {fileID: 0}
+  narratorSpeaker1: {fileID: 0}
+  narratorSpeaker2: {fileID: 0}
+  narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2: []
+  narratorSpeakerCues3: []
   itemList1:
   - {fileID: 484798855}
   itemList2: []
   itemList3: []
+  firstVisitItemList1Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  firstVisitItemList2Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  firstVisitItemList3Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
   nextScene: CastleCourtyard
+  firstVisitNarration1RevealObjects: []
+  firstVisitNarration2RevealObjects: []
+  firstVisitNarration3RevealObjects: []
+  firstVisitNarration1HideObjects: []
+  firstVisitNarration2HideObjects: []
+  firstVisitNarration3HideObjects: []
+  firstVisitItemList1RevealObjects: []
+  firstVisitItemList2RevealObjects: []
+  firstVisitItemList3RevealObjects: []
+  firstVisitItemList1HideObjects: []
+  firstVisitItemList2HideObjects: []
+  firstVisitItemList3HideObjects: []
+  secondVisitNarratorAudio1: {fileID: 0}
+  secondVisitNarratorAudio2: {fileID: 0}
+  secondVisitNarratorAudio3: {fileID: 0}
+  secondVisitNarratorSpeaker1: {fileID: 0}
+  secondVisitNarratorSpeaker2: {fileID: 0}
+  secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
+  secondVisitItemList1: []
+  secondVisitItemList2: []
+  secondVisitItemList3: []
+  secondVisitItemList1Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  secondVisitItemList2Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  secondVisitItemList3Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  secondVisitNextScene: 
+  secondVisitNarration1RevealObjects: []
+  secondVisitNarration2RevealObjects: []
+  secondVisitNarration3RevealObjects: []
+  secondVisitNarration1HideObjects: []
+  secondVisitNarration2HideObjects: []
+  secondVisitNarration3HideObjects: []
+  secondVisitItemList1RevealObjects: []
+  secondVisitItemList2RevealObjects: []
+  secondVisitItemList3RevealObjects: []
+  secondVisitItemList1HideObjects: []
+  secondVisitItemList2HideObjects: []
+  secondVisitItemList3HideObjects: []
+  thirdVisitNarratorAudio1: {fileID: 0}
+  thirdVisitNarratorAudio2: {fileID: 0}
+  thirdVisitNarratorAudio3: {fileID: 0}
+  thirdVisitNarratorSpeaker1: {fileID: 0}
+  thirdVisitNarratorSpeaker2: {fileID: 0}
+  thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
+  thirdVisitItemList1: []
+  thirdVisitItemList2: []
+  thirdVisitItemList3: []
+  thirdVisitItemList1Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  thirdVisitItemList2Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  thirdVisitItemList3Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  thirdVisitNextScene: 
+  thirdVisitNarration1RevealObjects: []
+  thirdVisitNarration2RevealObjects: []
+  thirdVisitNarration3RevealObjects: []
+  thirdVisitNarration1HideObjects: []
+  thirdVisitNarration2HideObjects: []
+  thirdVisitNarration3HideObjects: []
+  thirdVisitItemList1RevealObjects: []
+  thirdVisitItemList2RevealObjects: []
+  thirdVisitItemList3RevealObjects: []
+  thirdVisitItemList1HideObjects: []
+  thirdVisitItemList2HideObjects: []
+  thirdVisitItemList3HideObjects: []
+  fourthVisitNarratorAudio1: {fileID: 0}
+  fourthVisitNarratorAudio2: {fileID: 0}
+  fourthVisitNarratorAudio3: {fileID: 0}
+  fourthVisitNarratorSpeaker1: {fileID: 0}
+  fourthVisitNarratorSpeaker2: {fileID: 0}
+  fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
+  fourthVisitItemList1: []
+  fourthVisitItemList2: []
+  fourthVisitItemList3: []
+  fourthVisitItemList1Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  fourthVisitItemList2Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  fourthVisitItemList3Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
+  fourthVisitNextScene: 
+  fourthVisitNarration1RevealObjects: []
+  fourthVisitNarration2RevealObjects: []
+  fourthVisitNarration3RevealObjects: []
+  fourthVisitNarration1HideObjects: []
+  fourthVisitNarration2HideObjects: []
+  fourthVisitNarration3HideObjects: []
+  fourthVisitItemList1RevealObjects: []
+  fourthVisitItemList2RevealObjects: []
+  fourthVisitItemList3RevealObjects: []
+  fourthVisitItemList1HideObjects: []
+  fourthVisitItemList2HideObjects: []
+  fourthVisitItemList3HideObjects: []
+  replayNarrationObject: {fileID: 0}
+  narrationOverrides: []
 --- !u!4 &2084268276
 Transform:
   m_ObjectHideFlags: 0
