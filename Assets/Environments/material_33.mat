@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: material_33
-  m_Shader: {fileID: 4800000, guid: 4340a3cf1cde6416d957808a6ac79eed, type: 3}
+  m_Shader: {fileID: 4800000, guid: 99fa998bbbed3408aafa652b466d261d, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
@@ -38,6 +38,8 @@ Material:
     - _ZWrite: 0
     - alphaCutoff: 0.5
     - baseColorTexture_texCoord: 0
+    - metallicFactor: 0
+    - roughnessFactor: 0.38
     m_Colors:
     - baseColorFactor: {r: 0.1321645, g: 0.6226415, b: 0.40608916, a: 1}
     - baseColorTexture_Rotation: {r: 0, g: 0, b: 0, a: 0}
