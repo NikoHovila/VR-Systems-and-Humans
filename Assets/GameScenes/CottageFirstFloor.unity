@@ -165,6 +165,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Chair
+  localizationKey: 
 --- !u!64 &164835834
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -233,6 +234,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Shelf
+  localizationKey: 
 --- !u!64 &271708595
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -255,6 +257,68 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5959472474815789627, guid: 065e25db8e42c0443aff6fe315d34fd9, type: 3}
+--- !u!1001 &273937903
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.914312
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.6814782
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.250403
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_Name
+      value: mesh
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+--- !u!1 &273937904 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+  m_PrefabInstance: {fileID: 273937903}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &389255504
 GameObject:
   m_ObjectHideFlags: 0
@@ -525,6 +589,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Broom
+  localizationKey: 
 --- !u!136 &504793183
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -622,6 +687,9 @@ MonoBehaviour:
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 0}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2: []
+  narratorSpeakerCues3: []
   itemList1:
   - {fileID: 2375328511961862986}
   - {fileID: 1864502660}
@@ -666,6 +734,9 @@ MonoBehaviour:
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1:
   - {fileID: 1867724512}
   secondVisitItemList2: []
@@ -698,6 +769,9 @@ MonoBehaviour:
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
   thirdVisitItemList1:
   - {fileID: 635657430}
   thirdVisitItemList2:
@@ -737,6 +811,9 @@ MonoBehaviour:
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
   fourthVisitItemList1:
   - {fileID: 656448478}
   fourthVisitItemList2:
@@ -764,6 +841,7 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  replayNarrationObject: {fileID: 273937904}
   narrationOverrides:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 2e2fbdaa5b49dc14791880c7567ff7a4, type: 3}
@@ -1072,6 +1150,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Window
+  localizationKey: 
 --- !u!64 &638039996
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1645,6 +1724,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Chair
+  localizationKey: 
 --- !u!64 &839857022
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1908,6 +1988,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Table
+  localizationKey: 
 --- !u!64 &948656377
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2283,6 +2364,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Barrel
+  localizationKey: 
 --- !u!64 &1160485842
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2351,6 +2433,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Window
+  localizationKey: 
 --- !u!64 &1202146462
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2628,6 +2711,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Cupboard
+  localizationKey: 
 --- !u!64 &1373672954
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2823,6 +2907,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Chair
+  localizationKey: 
 --- !u!64 &1571294359
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2891,6 +2976,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Cup
+  localizationKey: 
 --- !u!136 &1742433455
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3087,6 +3173,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pickaxe
+  localizationKey: 
 --- !u!65 &1765706816
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3154,6 +3241,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Roof
+  localizationKey: 
 --- !u!64 &1815211988
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3476,6 +3564,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Caudron
+  localizationKey: 
 --- !u!64 &1878086896
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3544,6 +3633,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Axe
+  localizationKey: 
 --- !u!65 &1892845369
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3611,6 +3701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Pickaxe
+  localizationKey: 
 --- !u!65 &1923045291
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3678,6 +3769,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Chair
+  localizationKey: 
 --- !u!64 &1953331141
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3746,6 +3838,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Shelf
+  localizationKey: 
 --- !u!64 &2002136653
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3814,6 +3907,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Firewood
+  localizationKey: 
 --- !u!64 &2056870673
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3882,6 +3976,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
   displayName: Firewood
+  localizationKey: 
 --- !u!64 &2074468690
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4208,3 +4303,4 @@ SceneRoots:
   - {fileID: 396234904}
   - {fileID: 1491076905}
   - {fileID: 949571691}
+  - {fileID: 273937903}

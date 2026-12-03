@@ -256,6 +256,9 @@ MonoBehaviour:
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 0}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeakerCues1: []
+  narratorSpeakerCues2: []
+  narratorSpeakerCues3: []
   itemList1:
   - {fileID: 742846506}
   - {fileID: 1246782906}
@@ -289,6 +292,9 @@ MonoBehaviour:
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeakerCues1: []
+  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1: []
   secondVisitItemList2: []
   secondVisitItemList3: []
@@ -320,6 +326,9 @@ MonoBehaviour:
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeakerCues1: []
+  thirdVisitNarratorSpeakerCues2: []
+  thirdVisitNarratorSpeakerCues3: []
   thirdVisitItemList1: []
   thirdVisitItemList2: []
   thirdVisitItemList3: []
@@ -351,6 +360,9 @@ MonoBehaviour:
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeakerCues1: []
+  fourthVisitNarratorSpeakerCues2: []
+  fourthVisitNarratorSpeakerCues3: []
   fourthVisitItemList1: []
   fourthVisitItemList2: []
   fourthVisitItemList3: []
@@ -376,6 +388,7 @@ MonoBehaviour:
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  replayNarrationObject: {fileID: 1360358163}
   narrationOverrides:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 978134aafe6d3794f8c37a50eb1c5b3c, type: 3}
@@ -816,6 +829,68 @@ LightingSettings:
   m_PVRFilteringAtrousPositionSigmaIndirect: 2
   m_PVRFilteringAtrousPositionSigmaAO: 1
   m_RespectSceneVisibilityWhenBakingGI: 0
+--- !u!1001 &1360358162
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.005191803
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.99999964
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0008726948
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: m_Name
+      value: mesh
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+--- !u!1 &1360358163 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+  m_PrefabInstance: {fileID: 1360358162}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1429181044
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4852,3 +4927,4 @@ SceneRoots:
   - {fileID: 1246782905}
   - {fileID: 742846505}
   - {fileID: 1429181044}
+  - {fileID: 1360358162}
