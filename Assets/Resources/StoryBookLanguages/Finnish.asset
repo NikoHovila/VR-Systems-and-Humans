@@ -16,86 +16,86 @@ MonoBehaviour:
   nativeName: Suomi
   entries:
   - key: Altar
-    text: "Alttari"
+    text: Alttari
   - key: Axe
-    text: "Kirves"
+    text: Kirves
   - key: Barrel
-    text: "Tynnyri"
+    text: Tynnyri
   - key: Box
-    text: "Laatikko"
+    text: Laatikko
   - key: Broom
-    text: "Luuta"
+    text: Luuta
   - key: Bush
-    text: "Pensas"
+    text: Pensas
   - key: Candle
-    text: "Kynttilä"
+    text: "Kynttil\xE4"
   - key: Caudron
-    text: "Pata"
+    text: Pata
   - key: Chair
-    text: "Tuoli"
+    text: Tuoli
   - key: Cup
-    text: "Kuppi"
+    text: Kuppi
   - key: Cupboard
-    text: "Kaappi"
+    text: Kaappi
   - key: Curtain
-    text: "Verho"
+    text: Verho
   - key: Door
-    text: "Ovi"
+    text: Ovi
   - key: Firewood
-    text: "Polttopuut"
+    text: Polttopuut
   - key: Flowers
-    text: "Kukat"
+    text: Kukat
   - key: Minecart
-    text: "Kaivosvaunu"
+    text: Kaivosvaunu
   - key: Pickaxe
-    text: "Hakku"
+    text: Hakku
   - key: Pigeon
-    text: "Kyyhkynen"
+    text: Kyyhkynen
   - key: Pipe
-    text: "Putki"
+    text: Putki
   - key: Rock
-    text: "Kivi"
+    text: Kivi
   - key: Roof
-    text: "Katto"
+    text: Katto
   - key: Sack
-    text: "Säkki"
+    text: "S\xE4kki"
   - key: Shelf
-    text: "Hylly"
+    text: Hylly
   - key: Table
-    text: "Pöytä"
+    text: "P\xF6yt\xE4"
   - key: Tree
-    text: "Puu"
+    text: Puu
   - key: Well
-    text: "Kaivo"
+    text: Kaivo
   - key: Window
-    text: "Ikkuna"
+    text: Ikkuna
   - key: menu.choose
-    text: "Valitse kieli"
+    text: Valitse kieli
   - key: menu.enter
-    text: "Astu linnanpihalle"
+    text: Aloita Peli
   - key: menu.more
-    text: "Lisää kieliä"
+    text: "Lis\xE4\xE4 kieli\xE4"
   - key: menu.gazeHint
-    text: "Katso painiketta, kunnes viiva täyttyy."
+    text: "Katso painiketta, kunnes viiva t\xE4yttyy."
   - key: menu.pointerHint
-    text: "Aloita valitsemalla kieli."
+    text: Aloita valitsemalla kieli.
   - key: menu.play
-    text: "Pelaa"
+    text: Pelaa
   - key: menu.twist
-    text: "Näin käytät Twister-ohjaimia"
+    text: "N\xE4in k\xE4yt\xE4t Twister-ohjaimia"
   - key: game.reset
-    text: "NOLLAA"
+    text: NOLLAA
   - key: quiz.correct
-    text: "Oikein!"
+    text: Oikein!
   - key: quiz.wrong
-    text: "Väärin, oikea vastaus on {0}"
+    text: "V\xE4\xE4rin, oikea vastaus on {0}"
   - key: quiz.nextRoom
-    text: "Voit jatkaa seuraavaan huoneeseen"
+    text: Voit jatkaa seuraavaan huoneeseen
   - key: weight.target
-    text: "Tavoitepaino: {0} {1} {2}"
+    text: 'Tavoitepaino: {0} {1} {2}'
   - key: weight.current
-    text: "Nykyinen paino: {0}"
+    text: 'Nykyinen paino: {0}'
   - key: weight.complete
-    text: "Onneksi olkoon! Saavutit tavoitteen ja voit jatkaa!"
+    text: Onneksi olkoon! Saavutit tavoitteen ja voit jatkaa!
   - key: performance.readout
-    text: "FPS: {0:F0}\nRuutuaika: {1:F1} ms\nTavoite: {2}\nNäyttö: {3} Hz"
+    text: "FPS: {0:F0}\nRuutuaika: {1:F1} ms\nTavoite: {2}\nN\xE4ytt\xF6: {3} Hz"
