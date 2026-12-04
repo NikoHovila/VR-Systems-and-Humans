@@ -173,7 +173,26 @@ internal static class ForestNightAuthoring
             var velocity=ps.velocityOverLifetime;velocity.enabled=true;velocity.space=ParticleSystemSimulationSpace.World;velocity.x=.09f*(i%2==0?1:-1);velocity.y=.015f;velocity.z=-.055f;
             var col=ps.colorOverLifetime;col.enabled=true;var g=new Gradient();g.SetKeys(new[]{new GradientColorKey(Color.white,0),new GradientColorKey(Color.white,1)},new[]{new GradientAlphaKey(0,0),new GradientAlphaKey(1,.32f),new GradientAlphaKey(.85f,.63f),new GradientAlphaKey(0,1)});col.color=g;
             var r=ps.GetComponent<ParticleSystemRenderer>();r.sharedMaterial=material;r.shadowCastingMode=ShadowCastingMode.Off;r.receiveShadows=false;r.lightProbeUsage=LightProbeUsage.Off;r.reflectionProbeUsage=ReflectionProbeUsage.Off;
+            ConfigureWorldMist(ps);
         }
+    }
+    static void ConfigureWorldMist(ParticleSystem system)
+    {
+        var mesh = AssetDatabase.LoadAssetAtPath<Mesh>(Folder + "Forest Mist Wisp.asset");
+        if (!mesh) throw new InvalidOperationException("Missing forest mist wisp mesh.");
+
+        var main = system.main;
+        main.simulationSpace = ParticleSystemSimulationSpace.World;
+        main.startSizeZ = new ParticleSystem.MinMaxCurve(6.5f, 9.5f);
+        main.startRotation3D = true;
+        main.startRotationY = new ParticleSystem.MinMaxCurve(-.32f, .32f);
+
+        var renderer = system.GetComponent<ParticleSystemRenderer>();
+        renderer.renderMode = ParticleSystemRenderMode.Mesh;
+        renderer.mesh = mesh;
+        renderer.alignment = ParticleSystemRenderSpace.World;
+        renderer.allowRoll = false;
+        renderer.enableGPUInstancing = false;
     }
 }
 
