@@ -1659,7 +1659,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -6689036041284674117, guid: 9ce1c108d0aff7c459b6e84c78f2872c, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -6458264091920585885, guid: 9ce1c108d0aff7c459b6e84c78f2872c, type: 3}
       propertyPath: m_ScaleInLightmap

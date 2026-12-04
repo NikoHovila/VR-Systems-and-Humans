@@ -543,6 +543,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &504793180
 GameObject:
   m_ObjectHideFlags: 0
@@ -1104,6 +1107,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &638039993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,6 +1274,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!136 &656448480
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -1446,6 +1455,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!65 &681653927
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1586,6 +1598,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!65 &824513593
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1847,6 +1862,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!135 &930538544
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2046,6 +2064,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!65 &949571688
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2861,6 +2882,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1571294356
 GameObject:
   m_ObjectHideFlags: 0
@@ -3127,6 +3151,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1765706813
 GameObject:
   m_ObjectHideFlags: 0
@@ -3391,6 +3418,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1867724512
 GameObject:
   m_ObjectHideFlags: 0
@@ -3426,6 +3456,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!65 &1867724514
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4167,6 +4200,9 @@ MonoBehaviour:
   interactModeOverride: 3
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &7193284048116383745
 GameObject:
   m_ObjectHideFlags: 0
