@@ -228,6 +228,9 @@ public class SceneManager : MonoBehaviour
     [Header("Narration replay")]
     [Tooltip("Assign an object with an Interactive component. Interacting with it replays the latest narration.")]
     [SerializeField] private GameObject replayNarrationObject;
+    [Tooltip("Rotation speed for the narration replay object, in degrees per second.")]
+    [SerializeField, Min(0f)] private float replayObjectSpinSpeed = 15f;
+    [SerializeField] private Vector3 replayObjectSpinAxis = Vector3.up;
 
     [Header("Optional translated narration")]
     [SerializeField] private List<NarrationOverride> narrationOverrides = new List<NarrationOverride>();
@@ -293,6 +296,18 @@ public class SceneManager : MonoBehaviour
         narrationSource = GetComponent<AudioSource>();
         if (narrationSource == null)
             narrationSource = gameObject.AddComponent<AudioSource>();
+    }
+
+    private void Update()
+    {
+        if (replayNarrationObject == null || replayObjectSpinSpeed <= 0f ||
+            replayObjectSpinAxis.sqrMagnitude <= 0f)
+            return;
+
+        replayNarrationObject.transform.Rotate(
+            replayObjectSpinAxis.normalized,
+            replayObjectSpinSpeed * Time.deltaTime,
+            Space.Self);
     }
 
     private void Start()

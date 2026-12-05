@@ -680,6 +680,8 @@ MonoBehaviour:
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
   replayNarrationObject: {fileID: 1360358163}
+  replayObjectSpinSpeed: 15
+  replayObjectSpinAxis: {x: 0, y: 1, z: 0}
   narrationOverrides:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 978134aafe6d3794f8c37a50eb1c5b3c, type: 3}
@@ -985,6 +987,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1007010008
 GameObject:
   m_ObjectHideFlags: 0
@@ -1825,6 +1830,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1305657409
 GameObject:
   m_ObjectHideFlags: 0
@@ -1997,7 +2005,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.005191803
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2030,6 +2038,10 @@ PrefabInstance:
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722841627580272418, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: twistMultiplierOverride
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_Name
@@ -2161,6 +2173,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &1449547500
 GameObject:
   m_ObjectHideFlags: 0
@@ -6113,6 +6128,9 @@ MonoBehaviour:
   interactModeOverride: 0
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
+  interactionSound: {fileID: 0}
+  interactionSoundVolume: 1
+  deactivateAfterInteraction: 0
 --- !u!1 &8508525549106806192
 GameObject:
   m_ObjectHideFlags: 0

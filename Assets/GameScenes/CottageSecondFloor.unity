@@ -1918,6 +1918,8 @@ MonoBehaviour:
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
   replayNarrationObject: {fileID: 1795774619}
+  replayObjectSpinSpeed: 15
+  replayObjectSpinAxis: {x: 0, y: 1, z: 0}
   narrationOverrides:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: cc9cd9827c3195f4d89c4b0807a3d0d6, type: 3}
@@ -3646,15 +3648,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 10.189505
+      value: 8.884
       objectReference: {fileID: 0}
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.034654174
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.425649
+      value: 1.407
       objectReference: {fileID: 0}
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3683,6 +3685,10 @@ PrefabInstance:
     - target: {fileID: 2307874216871172741, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722841627580272418, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
+      propertyPath: twistMultiplierOverride
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3120123676890218559, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
       propertyPath: m_Name
