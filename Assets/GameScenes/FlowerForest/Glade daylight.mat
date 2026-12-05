@@ -1,0 +1,1542 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &-7293996448493044686
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 21.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -2672142463991872542, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-6987224836369082756
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 22.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -1732159216777743971, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-6677584690689806802
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 23.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -2447118904992951434, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-5659611566764152183
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 18.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -9087505034391122663, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-4600627755074396678
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 24.001 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 925084308850950140, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-4524458229692631939
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: .004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2868
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -7418166437116789001, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-4227857461575671033
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 30.003 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -3260640993307099278, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.48
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-3813642209126725177
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 7.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -2994374058007167164, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-3149182474549923750
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 26.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -5023096968468791897, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-1014078245414352853
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 25.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 9072189059158080921, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Glade daylight
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 1
+    - _MeadowAmount: 0.3
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1351589393585279503
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 28.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -1162812847579117102, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2128190960769670613
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 2.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2867
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 6107228799987672122, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2189163112304675257
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 29.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -8035341876988128142, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2272885811499544717
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: .003 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -8333767756695452246, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2433602195445027368
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 17.003 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 4316272038174106607, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &3191599262790219711
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 14.003 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 3520221419521136225, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &3340888966156510104
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 10.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 245727785395082854, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4330243204964085552
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 5.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2869
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -3112187905955043861, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4409999561860667838
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 27.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 6189391767844989182, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4853301557757994791
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 13.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -8972071987101187598, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4898144684725541591
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 3.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2864
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -7418166437116789001, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4939939642560262279
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 1.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2866
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -5523929372558175593, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &4989766165276097549
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: material - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -6703138409530995661, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &5243416224692354890
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 4.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2865
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -6511799899745677353, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &5806288833913427763
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 6.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2863
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -7656184459702003963, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 2
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &5935486300619337486
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 9.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 7653646275262004549, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &6313418897236286668
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 6216383505100293106, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &6957167616601393577
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 19.002 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 525263506031349033, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 1
+    - _ShadeAmount: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.91, g: 0.995, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &7369018379563458347
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: .005 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2870
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 9072189059158080921, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.33
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.18
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.85, g: 0.94, b: 0.95, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &8081211682765013051
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 8.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -452837712303008363, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 0
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &8407958564172112874
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 31.003 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2196976252659566403, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &8645090012583001191
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 15.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -6536712854279271303, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &8771187051623921864
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 12.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 5113559438986547135, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &8810708369580434808
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 11.004 - morning
+  m_Shader: {fileID: 4800000, guid: c116ce64bd8e91a47b83233dc36f7069, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Canopy:
+        m_Texture: {fileID: 2800000, guid: 7fa7065b0fb52c14bb24c526e5c94078, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -198718522236062245, guid: 7d0895289f7fff346878d8902da10716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CullMode: 0
+    - _DstBlend: 10
+    - _Haze: 0.55
+    - _MeadowAmount: 0.28
+    - _ShadeAmount: 0.79
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _Tint: {r: 0.9, g: 0.98, b: 0.92, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
