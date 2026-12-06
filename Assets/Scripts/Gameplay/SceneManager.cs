@@ -245,6 +245,8 @@ public class SceneManager : MonoBehaviour
     private VoiceReactiveSign lastNarrationSpeaker;
     private List<VoiceSpeakerCue> lastNarrationSpeakerCues;
     private GameObject activeQuestMarker;
+    // Read by AppleCrosshair to point the wayfinder leaf at the quest marker
+    public GameObject ActiveQuestMarker => activeQuestMarker;
     private float questMarkerDelayStartedAt;
     private bool questMarkerWaitingForReplay;
     private bool narrationPlaybackActive;

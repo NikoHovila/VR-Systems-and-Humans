@@ -11,11 +11,15 @@ public class NameDisplay : MonoBehaviour
     [SerializeField] private float maxDistance = 30f;
     [SerializeField] private LayerMask displayLayer = ~0;
     private readonly Dictionary<GameObject, bool> crosshairInitialStates = new Dictionary<GameObject, bool>();
+    private AppleCrosshair appleCrosshair;
 
     private void Awake()
     {
         if (viewCamera == null)
             viewCamera = Camera.main;
+
+        if (viewCamera != null)
+            appleCrosshair = viewCamera.GetComponentInChildren<AppleCrosshair>(true);
 
         if (crosshairs != null)
         {
@@ -73,6 +77,11 @@ public class NameDisplay : MonoBehaviour
 
     private void SetCrosshairVisible(bool visible)
     {
+        if (appleCrosshair == null && viewCamera != null)
+            appleCrosshair = viewCamera.GetComponentInChildren<AppleCrosshair>(true);
+        if (appleCrosshair != null)
+            appleCrosshair.SetVisible(visible);
+
         foreach (KeyValuePair<GameObject, bool> crosshairState in crosshairInitialStates)
         {
             if (crosshairState.Key != null)

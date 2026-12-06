@@ -38,6 +38,10 @@ public class TriggerInteract : MonoBehaviour
     private bool globalHoldProgressStarted;
     private Interactive objectHoldTarget;
 
+    public float ObjectHoldProgress => holdCircle != null && holdCircle.activeInHierarchy &&
+        objectHoldTarget != null && CameraInteract.selected == objectHoldTarget && minObjectHoldTime > 0f
+            ? Mathf.Clamp01(1f - objectHoldTimer / minObjectHoldTime) : 0f;
+
 
     void Start()
     {

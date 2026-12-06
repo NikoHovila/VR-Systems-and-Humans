@@ -30,6 +30,15 @@ public class CameraInteract : MonoBehaviour
     InteractMode lastMode = InteractMode.Twist;
     public static float dwellTimer = 1.5f;
     public static float twistMultiplier = 6f;
+
+    // Read by AppleCrosshair (visuals only, no game logic depends on these)
+    public static event System.Action<Interactive> Triggered;
+    public static float TwistProgress { get; private set; } // -1..1, +-1 = twist triggers
+    public static bool TwistReady => instance == null || instance.rollReset;
+    public static float DwellProgress => instance != null && selected != null &&
+        instance.lastMode == InteractMode.Dwell && instance.timer > 0f
+            ? Mathf.Clamp01((Time.time - instance.timer) / dwellTimer) : 0f;
+
     float timer = 0;
     float startAngle = 0;
     int twistVisual = 0;
@@ -106,6 +115,7 @@ public class CameraInteract : MonoBehaviour
         dwellCircle.GetComponent<Renderer>().sharedMaterial.SetTextureOffset("_MainTex", Vector2.up * 0.27f);
         dwellCircle.GetComponent<Renderer>().sharedMaterial.SetTextureScale("_MainTex", Vector2.one);
 
+        TwistProgress = 0f;
         twistCrosshair.SetActive(selected && lastMode == InteractMode.Twist && twistVisual == 0);
         if(lastMode == InteractMode.Twist)
         {
@@ -115,6 +125,7 @@ public class CameraInteract : MonoBehaviour
             crosshairEuler.x = crosshairEuler.x > 180 ? crosshairEuler.x-360 : crosshairEuler.x;
             float angdiff = (crosshairEuler.x-startAngle)*twistMultiplier;
             crosshairEuler.x = Mathf.Clamp(angdiff, -45f, 45f);
+            TwistProgress = crosshairEuler.x / 45f;
 
             otherCrosshair.color = rollReset ? Color.green : Color.red;
 
@@ -148,6 +159,7 @@ public class CameraInteract : MonoBehaviour
             return false;
 
         item.NotifyInteracted();
+        Triggered?.Invoke(item);
         item.SendMessage("Interact", SendMessageOptions.DontRequireReceiver);
         return true;
     }
