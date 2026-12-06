@@ -221,7 +221,7 @@ public class SceneManager : MonoBehaviour
         public string languageCode;
         public AudioClip originalClip;
         public AudioClip translatedClip;
-        [Tooltip("Optional speaker changes timed for this recording. An empty list uses the scene's existing cues.")]
+        [Tooltip("Speaker changes in seconds for this recording. Leave empty to reuse the original speaker order, scaling the times to this clip's duration. A cue with no speaker switches to the off-screen narrator.")]
         public List<VoiceSpeakerCue> speakerCues = new List<VoiceSpeakerCue>();
     }
 
@@ -587,8 +587,8 @@ public class SceneManager : MonoBehaviour
                     entry.originalClip == narratorClip && entry.translatedClip != null &&
                     string.Equals(entry.languageCode, LanguageManager.CurrentLanguage, System.StringComparison.OrdinalIgnoreCase));
                 AudioClip clipToPlay = translation != null ? translation.translatedClip : narratorClip;
-                List<VoiceSpeakerCue> speakerCues = translation != null && translation.speakerCues.Count > 0
-                    ? translation.speakerCues : configuration.SpeakerCues[step];
+                List<VoiceSpeakerCue> speakerCues = ResolveSpeakerCues(
+                    narratorClip, configuration.SpeakerCues[step], translation);
                 lastNarrationClip = clipToPlay;
                 lastNarrationSpeaker = configuration.SpeakerSigns[step];
                 lastNarrationSpeakerCues = speakerCues;
@@ -790,6 +790,32 @@ public class SceneManager : MonoBehaviour
         replayCoroutineRunning = false;
     }
 
+
+    private static List<VoiceSpeakerCue> ResolveSpeakerCues(
+        AudioClip original, List<VoiceSpeakerCue> originalCues, NarrationOverride translation)
+    {
+        if (translation == null)
+            return originalCues;
+        if (translation.speakerCues != null && translation.speakerCues.Count > 0)
+            return translation.speakerCues;
+        if (originalCues == null || originalCues.Count == 0 || original.length <= 0f)
+            return originalCues;
+
+        // Keep authoring data in seconds. Scale a playback copy so replay and repeat
+        // visits never rescale the scene's original cues.
+        float durationRatio = translation.translatedClip.length / original.length;
+        var translatedCues = new List<VoiceSpeakerCue>(originalCues.Count);
+        foreach (var cue in originalCues)
+        {
+            if (cue != null && cue.startTime >= 0f && cue.startTime < original.length)
+                translatedCues.Add(new VoiceSpeakerCue
+                {
+                    startTime = cue.startTime * durationRatio,
+                    speaker = cue.speaker
+                });
+        }
+        return translatedCues;
+    }
 
     private static List<VoiceSpeakerCue> GetOrderedValidSpeakerCues(
         List<VoiceSpeakerCue> speakerCues,

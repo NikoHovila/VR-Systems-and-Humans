@@ -1363,7 +1363,7 @@ MonoBehaviour:
   narratorAudio2: {fileID: 8300000, guid: 7000a2cba85352f469b3a20bb8ebf8fa, type: 3}
   narratorAudio3: {fileID: 0}
   narratorSpeaker1: {fileID: 0}
-  narratorSpeaker2: {fileID: 0}
+  narratorSpeaker2: {fileID: 780500013}
   narratorSpeaker3: {fileID: 0}
   narratorSpeakerCues1: []
   narratorSpeakerCues2: []
@@ -1805,6 +1805,113 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8219656459118422572, guid: 3f5effe2d66beab4eba253148eea444d, type: 3}
   m_PrefabInstance: {fileID: 772246872}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &780500010
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 196.4775
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.383475
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 9.22675
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.046
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.252
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.33815193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.3381517
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.62101007
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.6210098
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 122.862
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2bffc974c91ddd642885f3e814789cb3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      propertyPath: m_Name
+      value: Dwarfs at the mine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 780500013}
+  m_SourcePrefab: {fileID: 100100000, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+--- !u!1 &780500011 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+  m_PrefabInstance: {fileID: 780500010}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &780500012 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1efb0cb9b699ce442b183fcbb2d84037, type: 3}
+  m_PrefabInstance: {fileID: 780500010}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &780500013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 780500011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b40b72c48a44c78f48621b34d4b985, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceReactiveSign
+  signVisual: {fileID: 780500012}
+  maximumBounce: 0.12
+  maximumSwayDegrees: 5
+  maximumPitchTiltDegrees: 4
+  motionSpeed: 11
+  loudnessSensitivity: 12
+  minimumLoudness: 0.025
+  pitchSensitivity: 0.35
+  returnSpeed: 8
 --- !u!1 &792085908
 GameObject:
   m_ObjectHideFlags: 0
@@ -5861,3 +5968,4 @@ SceneRoots:
   - {fileID: 772246872}
   - {fileID: 35163192}
   - {fileID: 1645675330}
+  - {fileID: 780500010}

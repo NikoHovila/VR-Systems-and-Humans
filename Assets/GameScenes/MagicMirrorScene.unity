@@ -1488,7 +1488,7 @@ MonoBehaviour:
   - startTime: 0
     speaker: {fileID: 1035456635}
   - startTime: 6
-    speaker: {fileID: 0}
+    speaker: {fileID: 780501001}
   - startTime: 14
     speaker: {fileID: 1035456635}
   narratorSpeakerCues3:
@@ -1496,7 +1496,7 @@ MonoBehaviour:
     speaker: {fileID: 2014076255}
   - startTime: 4
     speaker: {fileID: 419084630}
-  - startTime: 5
+  - startTime: 5.66
     speaker: {fileID: 0}
   itemList1:
   - {fileID: 1867724512}
@@ -1536,7 +1536,15 @@ MonoBehaviour:
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
   secondVisitNarratorSpeakerCues1: []
-  secondVisitNarratorSpeakerCues2: []
+  secondVisitNarratorSpeakerCues2:
+  - startTime: 0
+    speaker: {fileID: 1035456635}
+  - startTime: 4.36
+    speaker: {fileID: 780501001}
+  - startTime: 10.4
+    speaker: {fileID: 1035456635}
+  - startTime: 15.6
+    speaker: {fileID: 0}
   secondVisitNarratorSpeakerCues3: []
   secondVisitItemList1:
   - {fileID: 1867724512}
@@ -1644,11 +1652,23 @@ MonoBehaviour:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 2b301a096c90c7747b4157b323861352, type: 3}
     translatedClip: {fileID: 8300000, guid: c7cce8af575fe1044988459694e45cd4, type: 3}
-    speakerCues: []
+    speakerCues:
+    - startTime: 0
+      speaker: {fileID: 1035456635}
+    - startTime: 4.72
+      speaker: {fileID: 780501001}
+    - startTime: 14.56
+      speaker: {fileID: 1035456635}
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 10cc45e02c660404f8625792668479ed, type: 3}
     translatedClip: {fileID: 8300000, guid: b1abf8cc591592a479ad2158e92cd37c, type: 3}
-    speakerCues: []
+    speakerCues:
+    - startTime: 0
+      speaker: {fileID: 2014076255}
+    - startTime: 3.28
+      speaker: {fileID: 419084630}
+    - startTime: 5.28
+      speaker: {fileID: 0}
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 93cd65000f1f8ad43b63281db748d9c7, type: 3}
     translatedClip: {fileID: 8300000, guid: c5d551189c2367d478693b14090a9809, type: 3}
@@ -1656,7 +1676,15 @@ MonoBehaviour:
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: eb4735337fca5d246a0643c271dda6dd, type: 3}
     translatedClip: {fileID: 8300000, guid: e704edb8eac372347b6b735928bff5e2, type: 3}
-    speakerCues: []
+    speakerCues:
+    - startTime: 0
+      speaker: {fileID: 1035456635}
+    - startTime: 3.7
+      speaker: {fileID: 780501001}
+    - startTime: 9.2
+      speaker: {fileID: 1035456635}
+    - startTime: 13.7
+      speaker: {fileID: 0}
 --- !u!4 &516985107
 Transform:
   m_ObjectHideFlags: 0
@@ -3852,7 +3880,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -6689036041284674117, guid: 20826e0b36516344b8fc19b5c9a8e607, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 780501001}
   m_SourcePrefab: {fileID: -5645937942226959685, guid: 20826e0b36516344b8fc19b5c9a8e607, type: 3}
 --- !u!1 &1963841902 stripped
 GameObject:
@@ -4151,6 +4182,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &780501001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1963841902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b40b72c48a44c78f48621b34d4b985, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceReactiveSign
+  signVisual: {fileID: 0}
+  maximumBounce: 0.025
+  maximumSwayDegrees: 5
+  maximumPitchTiltDegrees: 4
+  motionSpeed: 11
+  loudnessSensitivity: 12
+  minimumLoudness: 0.025
+  pitchSensitivity: 0.35
+  returnSpeed: 8
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
