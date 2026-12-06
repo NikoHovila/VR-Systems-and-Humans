@@ -12020,7 +12020,7 @@ GameObject:
   - component: {fileID: 1878086896}
   - component: {fileID: 1878086895}
   m_Layer: 0
-  m_Name: Caudron
+  m_Name: Cauldron
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12053,7 +12053,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aea8fd4746bc7fe43bb1f36718ed8e95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
-  displayName: Caudron
+  displayName: Cauldron
   localizationKey: 
 --- !u!64 &1878086896
 MeshCollider:
