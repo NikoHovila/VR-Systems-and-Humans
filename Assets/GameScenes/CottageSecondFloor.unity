@@ -380,7 +380,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95caf21551809d34a830659746980a65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -2849,7 +2849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -3889,31 +3889,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.847
+      value: 7.571
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.387
+      value: 0.395
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.671
+      value: -6.626
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.98621833
+      value: 0.9953655
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.0061027696
+      value: -0.003349493
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.16105767
+      value: 0.08839619
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.03736962
+      value: -0.037716217
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3921,7 +3921,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -18.55
+      value: 10.15
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: cc001749ea2ae524196ef1cbb2885ac0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -3955,7 +3955,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}

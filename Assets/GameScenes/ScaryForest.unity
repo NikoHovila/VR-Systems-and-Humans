@@ -2976,7 +2976,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8306275805206530385, guid: 87fa9e661b5461b4bbda044aaed9af34, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4139,7 +4139,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95caf21551809d34a830659746980a65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -4366,7 +4366,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -5038,7 +5038,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95caf21551809d34a830659746980a65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}

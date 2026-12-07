@@ -1676,7 +1676,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
@@ -3171,7 +3171,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -3978,7 +3978,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95caf21551809d34a830659746980a65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportSurface
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -5287,7 +5287,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -5694,7 +5694,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -6086,7 +6086,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
@@ -9898,7 +9898,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
@@ -11292,7 +11292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
@@ -11880,7 +11880,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
@@ -11918,7 +11918,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5396477a5d43d548b895786b44d8863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  interactModeOverride: 0
+  interactModeOverride: 3
   twistMultiplierOverride: 1.5
   dwellTimerOverride: 0
   interactionSound: {fileID: 0}
@@ -13552,7 +13552,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 743e5c824527e6143abbfc5f58097d86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUp
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
   interactionSound: {fileID: 8300000, guid: 2b15e81901f2be24ab14c795808e1229, type: 3}
