@@ -72,7 +72,7 @@ MonoBehaviour:
   - key: menu.choose
     text: Choose your language
   - key: menu.enter
-    text: Enter the courtyard
+    text: Start the game
   - key: menu.more
     text: More languages
   - key: menu.gazeHint

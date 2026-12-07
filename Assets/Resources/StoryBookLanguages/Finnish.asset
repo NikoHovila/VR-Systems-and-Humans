@@ -29,7 +29,7 @@ MonoBehaviour:
     text: Pensas
   - key: Candle
     text: "Kynttil\xE4"
-  - key: Caudron
+  - key: Cauldron
     text: Pata
   - key: Chair
     text: Tuoli
@@ -72,7 +72,7 @@ MonoBehaviour:
   - key: menu.choose
     text: Valitse kieli
   - key: menu.enter
-    text: Astu linnanpihalle
+    text: Aloita peli
   - key: menu.more
     text: "Lis\xE4\xE4 kieli\xE4"
   - key: menu.gazeHint
@@ -101,3 +101,7 @@ MonoBehaviour:
     text: "FPS: {0:F0}\nRuutuaika: {1:F1} ms\nTavoite: {2}\nN\xE4ytt\xF6: {3} Hz"
   - key: Replay narration
     text: Toista kerronta
+  - key: Bridge
+    text: Silta
+  - key: Fence
+    text: Aita
