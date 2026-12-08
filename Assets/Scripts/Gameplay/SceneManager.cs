@@ -27,26 +27,31 @@ public class SceneManager : MonoBehaviour
     public AudioClip narratorAudio1;
     public AudioClip narratorAudio2;
     public AudioClip narratorAudio3;
+    public AudioClip narratorAudio4;
 
     [Header("First Visit - Speaker signs (leave empty for off-screen narrator)")]
     public VoiceReactiveSign narratorSpeaker1;
     public VoiceReactiveSign narratorSpeaker2;
     public VoiceReactiveSign narratorSpeaker3;
+    public VoiceReactiveSign narratorSpeaker4;
 
     [Header("First Visit - Timed speakers (optional; cue at 0 starts the line)")]
     public List<VoiceSpeakerCue> narratorSpeakerCues1 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> narratorSpeakerCues2 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> narratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> narratorSpeakerCues4 = new List<VoiceSpeakerCue>();
 
     [Header("First Visit - Item lists")]
     public List<GameObject> itemList1 = new List<GameObject>();
     public List<GameObject> itemList2 = new List<GameObject>();
     public List<GameObject> itemList3 = new List<GameObject>();
+    public List<GameObject> itemList4 = new List<GameObject>();
 
     [Header("First Visit - Optional quest markers")]
     [SerializeField] private QuestMarkerSetting firstVisitItemList1Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting firstVisitItemList2Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting firstVisitItemList3Quest = new QuestMarkerSetting();
+    [SerializeField] private QuestMarkerSetting firstVisitItemList4Quest = new QuestMarkerSetting();
 
     [Header("First Visit - Scene transition")]
     [SerializeField] private string nextScene;
@@ -55,46 +60,55 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> firstVisitNarration1RevealObjects = new List<GameObject>();
     public List<GameObject> firstVisitNarration2RevealObjects = new List<GameObject>();
     public List<GameObject> firstVisitNarration3RevealObjects = new List<GameObject>();
+    public List<GameObject> firstVisitNarration4RevealObjects = new List<GameObject>();
 
     [Header("First Visit - Objects hidden after narration")]
     public List<GameObject> firstVisitNarration1HideObjects = new List<GameObject>();
     public List<GameObject> firstVisitNarration2HideObjects = new List<GameObject>();
     public List<GameObject> firstVisitNarration3HideObjects = new List<GameObject>();
+    public List<GameObject> firstVisitNarration4HideObjects = new List<GameObject>();
 
     [Header("First Visit - Objects revealed after item lists")]
     public List<GameObject> firstVisitItemList1RevealObjects = new List<GameObject>();
     public List<GameObject> firstVisitItemList2RevealObjects = new List<GameObject>();
     public List<GameObject> firstVisitItemList3RevealObjects = new List<GameObject>();
+    public List<GameObject> firstVisitItemList4RevealObjects = new List<GameObject>();
 
     [Header("First Visit - Objects hidden after item lists")]
     public List<GameObject> firstVisitItemList1HideObjects = new List<GameObject>();
     public List<GameObject> firstVisitItemList2HideObjects = new List<GameObject>();
     public List<GameObject> firstVisitItemList3HideObjects = new List<GameObject>();
+    public List<GameObject> firstVisitItemList4HideObjects = new List<GameObject>();
 
     [Header("Second Visit - Narrator audio")]
     public AudioClip secondVisitNarratorAudio1;
     public AudioClip secondVisitNarratorAudio2;
     public AudioClip secondVisitNarratorAudio3;
+    public AudioClip secondVisitNarratorAudio4;
 
     [Header("Second Visit - Speaker signs (leave empty for off-screen narrator)")]
     public VoiceReactiveSign secondVisitNarratorSpeaker1;
     public VoiceReactiveSign secondVisitNarratorSpeaker2;
     public VoiceReactiveSign secondVisitNarratorSpeaker3;
+    public VoiceReactiveSign secondVisitNarratorSpeaker4;
 
     [Header("Second Visit - Timed speakers (optional; cue at 0 starts the line)")]
     public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> secondVisitNarratorSpeakerCues4 = new List<VoiceSpeakerCue>();
 
     [Header("Second Visit - Item lists")]
     public List<GameObject> secondVisitItemList1 = new List<GameObject>();
     public List<GameObject> secondVisitItemList2 = new List<GameObject>();
     public List<GameObject> secondVisitItemList3 = new List<GameObject>();
+    public List<GameObject> secondVisitItemList4 = new List<GameObject>();
 
     [Header("Second Visit - Optional quest markers")]
     [SerializeField] private QuestMarkerSetting secondVisitItemList1Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting secondVisitItemList2Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting secondVisitItemList3Quest = new QuestMarkerSetting();
+    [SerializeField] private QuestMarkerSetting secondVisitItemList4Quest = new QuestMarkerSetting();
 
     [Header("Second Visit - Scene transition")]
     [SerializeField] private string secondVisitNextScene;
@@ -103,46 +117,55 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> secondVisitNarration1RevealObjects = new List<GameObject>();
     public List<GameObject> secondVisitNarration2RevealObjects = new List<GameObject>();
     public List<GameObject> secondVisitNarration3RevealObjects = new List<GameObject>();
+    public List<GameObject> secondVisitNarration4RevealObjects = new List<GameObject>();
 
     [Header("Second Visit - Objects hidden after narration")]
     public List<GameObject> secondVisitNarration1HideObjects = new List<GameObject>();
     public List<GameObject> secondVisitNarration2HideObjects = new List<GameObject>();
     public List<GameObject> secondVisitNarration3HideObjects = new List<GameObject>();
+    public List<GameObject> secondVisitNarration4HideObjects = new List<GameObject>();
 
     [Header("Second Visit - Objects revealed after item lists")]
     public List<GameObject> secondVisitItemList1RevealObjects = new List<GameObject>();
     public List<GameObject> secondVisitItemList2RevealObjects = new List<GameObject>();
     public List<GameObject> secondVisitItemList3RevealObjects = new List<GameObject>();
+    public List<GameObject> secondVisitItemList4RevealObjects = new List<GameObject>();
 
     [Header("Second Visit - Objects hidden after item lists")]
     public List<GameObject> secondVisitItemList1HideObjects = new List<GameObject>();
     public List<GameObject> secondVisitItemList2HideObjects = new List<GameObject>();
     public List<GameObject> secondVisitItemList3HideObjects = new List<GameObject>();
+    public List<GameObject> secondVisitItemList4HideObjects = new List<GameObject>();
 
     [Header("Third Visit - Narrator audio")]
     public AudioClip thirdVisitNarratorAudio1;
     public AudioClip thirdVisitNarratorAudio2;
     public AudioClip thirdVisitNarratorAudio3;
+    public AudioClip thirdVisitNarratorAudio4;
 
     [Header("Third Visit - Speaker signs (leave empty for off-screen narrator)")]
     public VoiceReactiveSign thirdVisitNarratorSpeaker1;
     public VoiceReactiveSign thirdVisitNarratorSpeaker2;
     public VoiceReactiveSign thirdVisitNarratorSpeaker3;
+    public VoiceReactiveSign thirdVisitNarratorSpeaker4;
 
     [Header("Third Visit - Timed speakers (optional; cue at 0 starts the line)")]
     public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> thirdVisitNarratorSpeakerCues4 = new List<VoiceSpeakerCue>();
 
     [Header("Third Visit - Item lists")]
     public List<GameObject> thirdVisitItemList1 = new List<GameObject>();
     public List<GameObject> thirdVisitItemList2 = new List<GameObject>();
     public List<GameObject> thirdVisitItemList3 = new List<GameObject>();
+    public List<GameObject> thirdVisitItemList4 = new List<GameObject>();
 
     [Header("Third Visit - Optional quest markers")]
     [SerializeField] private QuestMarkerSetting thirdVisitItemList1Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting thirdVisitItemList2Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting thirdVisitItemList3Quest = new QuestMarkerSetting();
+    [SerializeField] private QuestMarkerSetting thirdVisitItemList4Quest = new QuestMarkerSetting();
 
     [Header("Third Visit - Scene transition")]
     [SerializeField] private string thirdVisitNextScene;
@@ -151,46 +174,55 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> thirdVisitNarration1RevealObjects = new List<GameObject>();
     public List<GameObject> thirdVisitNarration2RevealObjects = new List<GameObject>();
     public List<GameObject> thirdVisitNarration3RevealObjects = new List<GameObject>();
+    public List<GameObject> thirdVisitNarration4RevealObjects = new List<GameObject>();
 
     [Header("Third Visit - Objects hidden after narration")]
     public List<GameObject> thirdVisitNarration1HideObjects = new List<GameObject>();
     public List<GameObject> thirdVisitNarration2HideObjects = new List<GameObject>();
     public List<GameObject> thirdVisitNarration3HideObjects = new List<GameObject>();
+    public List<GameObject> thirdVisitNarration4HideObjects = new List<GameObject>();
 
     [Header("Third Visit - Objects revealed after item lists")]
     public List<GameObject> thirdVisitItemList1RevealObjects = new List<GameObject>();
     public List<GameObject> thirdVisitItemList2RevealObjects = new List<GameObject>();
     public List<GameObject> thirdVisitItemList3RevealObjects = new List<GameObject>();
+    public List<GameObject> thirdVisitItemList4RevealObjects = new List<GameObject>();
 
     [Header("Third Visit - Objects hidden after item lists")]
     public List<GameObject> thirdVisitItemList1HideObjects = new List<GameObject>();
     public List<GameObject> thirdVisitItemList2HideObjects = new List<GameObject>();
     public List<GameObject> thirdVisitItemList3HideObjects = new List<GameObject>();
+    public List<GameObject> thirdVisitItemList4HideObjects = new List<GameObject>();
 
     [Header("Fourth Visit - Narrator audio")]
     public AudioClip fourthVisitNarratorAudio1;
     public AudioClip fourthVisitNarratorAudio2;
     public AudioClip fourthVisitNarratorAudio3;
+    public AudioClip fourthVisitNarratorAudio4;
 
     [Header("Fourth Visit - Speaker signs (leave empty for off-screen narrator)")]
     public VoiceReactiveSign fourthVisitNarratorSpeaker1;
     public VoiceReactiveSign fourthVisitNarratorSpeaker2;
     public VoiceReactiveSign fourthVisitNarratorSpeaker3;
+    public VoiceReactiveSign fourthVisitNarratorSpeaker4;
 
     [Header("Fourth Visit - Timed speakers (optional; cue at 0 starts the line)")]
     public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues1 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues2 = new List<VoiceSpeakerCue>();
     public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues3 = new List<VoiceSpeakerCue>();
+    public List<VoiceSpeakerCue> fourthVisitNarratorSpeakerCues4 = new List<VoiceSpeakerCue>();
 
     [Header("Fourth Visit - Item lists")]
     public List<GameObject> fourthVisitItemList1 = new List<GameObject>();
     public List<GameObject> fourthVisitItemList2 = new List<GameObject>();
     public List<GameObject> fourthVisitItemList3 = new List<GameObject>();
+    public List<GameObject> fourthVisitItemList4 = new List<GameObject>();
 
     [Header("Fourth Visit - Optional quest markers")]
     [SerializeField] private QuestMarkerSetting fourthVisitItemList1Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting fourthVisitItemList2Quest = new QuestMarkerSetting();
     [SerializeField] private QuestMarkerSetting fourthVisitItemList3Quest = new QuestMarkerSetting();
+    [SerializeField] private QuestMarkerSetting fourthVisitItemList4Quest = new QuestMarkerSetting();
 
     [Header("Fourth Visit - Scene transition")]
     [SerializeField] private string fourthVisitNextScene;
@@ -199,21 +231,25 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> fourthVisitNarration1RevealObjects = new List<GameObject>();
     public List<GameObject> fourthVisitNarration2RevealObjects = new List<GameObject>();
     public List<GameObject> fourthVisitNarration3RevealObjects = new List<GameObject>();
+    public List<GameObject> fourthVisitNarration4RevealObjects = new List<GameObject>();
 
     [Header("Fourth Visit - Objects hidden after narration")]
     public List<GameObject> fourthVisitNarration1HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitNarration2HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitNarration3HideObjects = new List<GameObject>();
+    public List<GameObject> fourthVisitNarration4HideObjects = new List<GameObject>();
 
     [Header("Fourth Visit - Objects revealed after item lists")]
     public List<GameObject> fourthVisitItemList1RevealObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList2RevealObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList3RevealObjects = new List<GameObject>();
+    public List<GameObject> fourthVisitItemList4RevealObjects = new List<GameObject>();
 
     [Header("Fourth Visit - Objects hidden after item lists")]
     public List<GameObject> fourthVisitItemList1HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList2HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList3HideObjects = new List<GameObject>();
+    public List<GameObject> fourthVisitItemList4HideObjects = new List<GameObject>();
 
     [System.Serializable]
     private class NarrationOverride
@@ -388,64 +424,64 @@ public class SceneManager : MonoBehaviour
         {
             case 1:
                 return new VisitConfiguration(
-                    new[] { narratorAudio1, narratorAudio2, narratorAudio3 },
-                    new[] { narratorSpeaker1, narratorSpeaker2, narratorSpeaker3 },
-                    new[] { narratorSpeakerCues1, narratorSpeakerCues2, narratorSpeakerCues3 },
-                    new[] { itemList1, itemList2, itemList3 },
+                    new[] { narratorAudio1, narratorAudio2, narratorAudio3, narratorAudio4 },
+                    new[] { narratorSpeaker1, narratorSpeaker2, narratorSpeaker3, narratorSpeaker4 },
+                    new[] { narratorSpeakerCues1, narratorSpeakerCues2, narratorSpeakerCues3, narratorSpeakerCues4 },
+                    new[] { itemList1, itemList2, itemList3, itemList4 },
                     nextScene,
-                    new[] { firstVisitNarration1RevealObjects, firstVisitNarration2RevealObjects, firstVisitNarration3RevealObjects },
-                    new[] { firstVisitNarration1HideObjects, firstVisitNarration2HideObjects, firstVisitNarration3HideObjects },
-                    new[] { firstVisitItemList1RevealObjects, firstVisitItemList2RevealObjects, firstVisitItemList3RevealObjects },
-                    new[] { firstVisitItemList1HideObjects, firstVisitItemList2HideObjects, firstVisitItemList3HideObjects },
-                    new[] { firstVisitItemList1Quest, firstVisitItemList2Quest, firstVisitItemList3Quest });
+                    new[] { firstVisitNarration1RevealObjects, firstVisitNarration2RevealObjects, firstVisitNarration3RevealObjects, firstVisitNarration4RevealObjects },
+                    new[] { firstVisitNarration1HideObjects, firstVisitNarration2HideObjects, firstVisitNarration3HideObjects, firstVisitNarration4HideObjects },
+                    new[] { firstVisitItemList1RevealObjects, firstVisitItemList2RevealObjects, firstVisitItemList3RevealObjects, firstVisitItemList4RevealObjects },
+                    new[] { firstVisitItemList1HideObjects, firstVisitItemList2HideObjects, firstVisitItemList3HideObjects, firstVisitItemList4HideObjects },
+                    new[] { firstVisitItemList1Quest, firstVisitItemList2Quest, firstVisitItemList3Quest, firstVisitItemList4Quest });
             case 2:
                 return new VisitConfiguration(
-                    new[] { secondVisitNarratorAudio1, secondVisitNarratorAudio2, secondVisitNarratorAudio3 },
-                    new[] { secondVisitNarratorSpeaker1, secondVisitNarratorSpeaker2, secondVisitNarratorSpeaker3 },
-                    new[] { secondVisitNarratorSpeakerCues1, secondVisitNarratorSpeakerCues2, secondVisitNarratorSpeakerCues3 },
-                    new[] { secondVisitItemList1, secondVisitItemList2, secondVisitItemList3 },
+                    new[] { secondVisitNarratorAudio1, secondVisitNarratorAudio2, secondVisitNarratorAudio3, secondVisitNarratorAudio4 },
+                    new[] { secondVisitNarratorSpeaker1, secondVisitNarratorSpeaker2, secondVisitNarratorSpeaker3, secondVisitNarratorSpeaker4 },
+                    new[] { secondVisitNarratorSpeakerCues1, secondVisitNarratorSpeakerCues2, secondVisitNarratorSpeakerCues3, secondVisitNarratorSpeakerCues4 },
+                    new[] { secondVisitItemList1, secondVisitItemList2, secondVisitItemList3, secondVisitItemList4 },
                     secondVisitNextScene,
-                    new[] { secondVisitNarration1RevealObjects, secondVisitNarration2RevealObjects, secondVisitNarration3RevealObjects },
-                    new[] { secondVisitNarration1HideObjects, secondVisitNarration2HideObjects, secondVisitNarration3HideObjects },
-                    new[] { secondVisitItemList1RevealObjects, secondVisitItemList2RevealObjects, secondVisitItemList3RevealObjects },
-                    new[] { secondVisitItemList1HideObjects, secondVisitItemList2HideObjects, secondVisitItemList3HideObjects },
-                    new[] { secondVisitItemList1Quest, secondVisitItemList2Quest, secondVisitItemList3Quest });
+                    new[] { secondVisitNarration1RevealObjects, secondVisitNarration2RevealObjects, secondVisitNarration3RevealObjects, secondVisitNarration4RevealObjects },
+                    new[] { secondVisitNarration1HideObjects, secondVisitNarration2HideObjects, secondVisitNarration3HideObjects, secondVisitNarration4HideObjects },
+                    new[] { secondVisitItemList1RevealObjects, secondVisitItemList2RevealObjects, secondVisitItemList3RevealObjects, secondVisitItemList4RevealObjects },
+                    new[] { secondVisitItemList1HideObjects, secondVisitItemList2HideObjects, secondVisitItemList3HideObjects, secondVisitItemList4HideObjects },
+                    new[] { secondVisitItemList1Quest, secondVisitItemList2Quest, secondVisitItemList3Quest, secondVisitItemList4Quest });
             case 3:
                 return new VisitConfiguration(
-                    new[] { thirdVisitNarratorAudio1, thirdVisitNarratorAudio2, thirdVisitNarratorAudio3 },
-                    new[] { thirdVisitNarratorSpeaker1, thirdVisitNarratorSpeaker2, thirdVisitNarratorSpeaker3 },
-                    new[] { thirdVisitNarratorSpeakerCues1, thirdVisitNarratorSpeakerCues2, thirdVisitNarratorSpeakerCues3 },
-                    new[] { thirdVisitItemList1, thirdVisitItemList2, thirdVisitItemList3 },
+                    new[] { thirdVisitNarratorAudio1, thirdVisitNarratorAudio2, thirdVisitNarratorAudio3, thirdVisitNarratorAudio4 },
+                    new[] { thirdVisitNarratorSpeaker1, thirdVisitNarratorSpeaker2, thirdVisitNarratorSpeaker3, thirdVisitNarratorSpeaker4 },
+                    new[] { thirdVisitNarratorSpeakerCues1, thirdVisitNarratorSpeakerCues2, thirdVisitNarratorSpeakerCues3, thirdVisitNarratorSpeakerCues4 },
+                    new[] { thirdVisitItemList1, thirdVisitItemList2, thirdVisitItemList3, thirdVisitItemList4 },
                     thirdVisitNextScene,
-                    new[] { thirdVisitNarration1RevealObjects, thirdVisitNarration2RevealObjects, thirdVisitNarration3RevealObjects },
-                    new[] { thirdVisitNarration1HideObjects, thirdVisitNarration2HideObjects, thirdVisitNarration3HideObjects },
-                    new[] { thirdVisitItemList1RevealObjects, thirdVisitItemList2RevealObjects, thirdVisitItemList3RevealObjects },
-                    new[] { thirdVisitItemList1HideObjects, thirdVisitItemList2HideObjects, thirdVisitItemList3HideObjects },
-                    new[] { thirdVisitItemList1Quest, thirdVisitItemList2Quest, thirdVisitItemList3Quest });
+                    new[] { thirdVisitNarration1RevealObjects, thirdVisitNarration2RevealObjects, thirdVisitNarration3RevealObjects, thirdVisitNarration4RevealObjects },
+                    new[] { thirdVisitNarration1HideObjects, thirdVisitNarration2HideObjects, thirdVisitNarration3HideObjects, thirdVisitNarration4HideObjects },
+                    new[] { thirdVisitItemList1RevealObjects, thirdVisitItemList2RevealObjects, thirdVisitItemList3RevealObjects, thirdVisitItemList4RevealObjects },
+                    new[] { thirdVisitItemList1HideObjects, thirdVisitItemList2HideObjects, thirdVisitItemList3HideObjects, thirdVisitItemList4HideObjects },
+                    new[] { thirdVisitItemList1Quest, thirdVisitItemList2Quest, thirdVisitItemList3Quest, thirdVisitItemList4Quest });
             case 4:
                 return new VisitConfiguration(
-                    new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3 },
-                    new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3 },
-                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3 },
-                    new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3 },
+                    new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3, fourthVisitNarratorAudio4 },
+                    new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3, fourthVisitNarratorSpeaker4 },
+                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3, fourthVisitNarratorSpeakerCues4 },
+                    new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3, fourthVisitItemList4 },
                     fourthVisitNextScene,
-                    new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects },
-                    new[] { fourthVisitNarration1HideObjects, fourthVisitNarration2HideObjects, fourthVisitNarration3HideObjects },
-                    new[] { fourthVisitItemList1RevealObjects, fourthVisitItemList2RevealObjects, fourthVisitItemList3RevealObjects },
-                    new[] { fourthVisitItemList1HideObjects, fourthVisitItemList2HideObjects, fourthVisitItemList3HideObjects },
-                    new[] { fourthVisitItemList1Quest, fourthVisitItemList2Quest, fourthVisitItemList3Quest });
+                    new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects, fourthVisitNarration4RevealObjects },
+                    new[] { fourthVisitNarration1HideObjects, fourthVisitNarration2HideObjects, fourthVisitNarration3HideObjects, fourthVisitNarration4HideObjects },
+                    new[] { fourthVisitItemList1RevealObjects, fourthVisitItemList2RevealObjects, fourthVisitItemList3RevealObjects, fourthVisitItemList4RevealObjects },
+                    new[] { fourthVisitItemList1HideObjects, fourthVisitItemList2HideObjects, fourthVisitItemList3HideObjects, fourthVisitItemList4HideObjects },
+                    new[] { fourthVisitItemList1Quest, fourthVisitItemList2Quest, fourthVisitItemList3Quest, fourthVisitItemList4Quest });
             default:
                 return new VisitConfiguration(
-                    new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3 },
-                    new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3 },
-                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3 },
-                    new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3 },
+                    new[] { fourthVisitNarratorAudio1, fourthVisitNarratorAudio2, fourthVisitNarratorAudio3, fourthVisitNarratorAudio4 },
+                    new[] { fourthVisitNarratorSpeaker1, fourthVisitNarratorSpeaker2, fourthVisitNarratorSpeaker3, fourthVisitNarratorSpeaker4 },
+                    new[] { fourthVisitNarratorSpeakerCues1, fourthVisitNarratorSpeakerCues2, fourthVisitNarratorSpeakerCues3, fourthVisitNarratorSpeakerCues4 },
+                    new[] { fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3, fourthVisitItemList4 },
                     fourthVisitNextScene,
-                    new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects },
-                    new[] { fourthVisitNarration1HideObjects, fourthVisitNarration2HideObjects, fourthVisitNarration3HideObjects },
-                    new[] { fourthVisitItemList1RevealObjects, fourthVisitItemList2RevealObjects, fourthVisitItemList3RevealObjects },
-                    new[] { fourthVisitItemList1HideObjects, fourthVisitItemList2HideObjects, fourthVisitItemList3HideObjects },
-                    new[] { fourthVisitItemList1Quest, fourthVisitItemList2Quest, fourthVisitItemList3Quest });
+                    new[] { fourthVisitNarration1RevealObjects, fourthVisitNarration2RevealObjects, fourthVisitNarration3RevealObjects, fourthVisitNarration4RevealObjects },
+                    new[] { fourthVisitNarration1HideObjects, fourthVisitNarration2HideObjects, fourthVisitNarration3HideObjects, fourthVisitNarration4HideObjects },
+                    new[] { fourthVisitItemList1RevealObjects, fourthVisitItemList2RevealObjects, fourthVisitItemList3RevealObjects, fourthVisitItemList4RevealObjects },
+                    new[] { fourthVisitItemList1HideObjects, fourthVisitItemList2HideObjects, fourthVisitItemList3HideObjects, fourthVisitItemList4HideObjects },
+                    new[] { fourthVisitItemList1Quest, fourthVisitItemList2Quest, fourthVisitItemList3Quest, fourthVisitItemList4Quest });
         }
     }
 
@@ -508,10 +544,10 @@ public class SceneManager : MonoBehaviour
     {
         return new[]
         {
-            itemList1, itemList2, itemList3,
-            secondVisitItemList1, secondVisitItemList2, secondVisitItemList3,
-            thirdVisitItemList1, thirdVisitItemList2, thirdVisitItemList3,
-            fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3,
+            itemList1, itemList2, itemList3, itemList4,
+            secondVisitItemList1, secondVisitItemList2, secondVisitItemList3, secondVisitItemList4,
+            thirdVisitItemList1, thirdVisitItemList2, thirdVisitItemList3, thirdVisitItemList4,
+            fourthVisitItemList1, fourthVisitItemList2, fourthVisitItemList3, fourthVisitItemList4,
         };
     }
 
