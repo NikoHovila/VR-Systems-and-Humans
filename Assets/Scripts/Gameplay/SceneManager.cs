@@ -317,6 +317,7 @@ public class SceneManager : MonoBehaviour
         HideAllQuestMarkers();
         PrepareItemLists();
         PrepareNarrationReplay();
+        CardboardRestartOverlay.Install(gameObject);
 
         Scene currentScene = UnitySceneManager.GetActiveScene();
         CurrentVisitNumber = RecordSceneVisit(currentScene);
