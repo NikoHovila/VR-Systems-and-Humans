@@ -112,3 +112,11 @@ MonoBehaviour:
     text: Look at a flower
   - key: flowers.tilt
     text: Twist to pick a flower
+  - key: courtyard.aimGround
+    text: Look at the ground
+  - key: courtyard.teleport
+    text: Press the button to teleport
+  - key: courtyard.aimCharacter
+    text: Look at Snow White
+  - key: courtyard.talk
+    text: Press the button to talk
