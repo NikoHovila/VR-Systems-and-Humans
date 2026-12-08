@@ -108,3 +108,7 @@ MonoBehaviour:
       {3} Hz'
   - key: Replay narration
     text: Replay narration
+  - key: flowers.aim
+    text: Look at a flower
+  - key: flowers.tilt
+    text: Twist to pick a flower

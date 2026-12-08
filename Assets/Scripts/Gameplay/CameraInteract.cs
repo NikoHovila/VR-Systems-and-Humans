@@ -45,6 +45,7 @@ public class CameraInteract : MonoBehaviour
     bool rollReset = true;
 
     public static RaycastHit GetLatestHit() { return hit; }
+    public static Transform GazeOrigin => instance != null ? instance.transform : null;
     public static Transform GetPlayerTransform()
     {
         return instance.player ? instance.player : Camera.main.transform.parent;

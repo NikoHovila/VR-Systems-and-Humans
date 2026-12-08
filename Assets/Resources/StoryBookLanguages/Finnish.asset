@@ -105,3 +105,7 @@ MonoBehaviour:
     text: Silta
   - key: Fence
     text: Aita
+  - key: flowers.aim
+    text: Katso kukkaa
+  - key: flowers.tilt
+    text: Poimi kukka kallistamalla päätä
