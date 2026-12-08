@@ -544,7 +544,7 @@ MonoBehaviour:
   narratorAudio1: {fileID: 8300000, guid: 978134aafe6d3794f8c37a50eb1c5b3c, type: 3}
   narratorAudio2: {fileID: 0}
   narratorAudio3: {fileID: 0}
-  narratorSpeaker1: {fileID: 780500013}
+  narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 0}
   narratorSpeaker3: {fileID: 0}
   narratorSpeakerCues1: []
@@ -580,8 +580,8 @@ MonoBehaviour:
   secondVisitNarratorAudio1: {fileID: 8300000, guid: fa67d907058f00d48be442b5e953d053, type: 3}
   secondVisitNarratorAudio2: {fileID: 0}
   secondVisitNarratorAudio3: {fileID: 0}
-  secondVisitNarratorSpeaker1: {fileID: 0}
-  secondVisitNarratorSpeaker2: {fileID: 780500013}
+  secondVisitNarratorSpeaker1: {fileID: 780500013}
+  secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
   secondVisitNarratorSpeakerCues1: []
   secondVisitNarratorSpeakerCues2: []
