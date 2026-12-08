@@ -11401,7 +11401,7 @@ MonoBehaviour:
     - startTime: 0
       speaker: {fileID: 780500023}
     - startTime: 3.17
-      speaker: {fileID: 780500014}
+      speaker: {fileID: 522694114}
   - languageCode: FI
     originalClip: {fileID: 8300000, guid: 61a20745ac661fc49b7ca0230c6bd213, type: 3}
     translatedClip: {fileID: 8300000, guid: 49aebdbd2ab4c5045ac20ec7ae24ecb3, type: 3}
