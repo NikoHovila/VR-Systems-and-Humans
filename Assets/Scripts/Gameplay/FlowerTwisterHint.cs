@@ -27,7 +27,7 @@ public class FlowerTwisterHint : MonoBehaviour
         rect.localPosition = Vector3.zero;
         rect.localRotation = Quaternion.identity;
         rect.sizeDelta = new Vector2(570, 148);
-        rect.localScale = Vector3.one * 0.001f;
+        rect.localScale = Vector3.one * 0.0012f;
         var background = card.GetComponent<Image>();
         background.color = new Color(0.08f, 0.055f, 0.025f, 0.92f);
         background.raycastTarget = false;
