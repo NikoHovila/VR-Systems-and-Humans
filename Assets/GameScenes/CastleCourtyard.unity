@@ -3569,7 +3569,7 @@ GameObject:
   - component: {fileID: 688099909}
   - component: {fileID: 688099908}
   m_Layer: 0
-  m_Name: Tree
+  m_Name: "Bushtaiehk\xE4tree"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3602,7 +3602,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aea8fd4746bc7fe43bb1f36718ed8e95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectName
-  displayName: Tree
+  displayName: Bush
   localizationKey: 
 --- !u!64 &688099909
 MeshCollider:
