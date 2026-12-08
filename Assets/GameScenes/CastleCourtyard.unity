@@ -3840,6 +3840,53 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8006349410710402517, guid: e8517c4336bb09c47897ecc31c6268af, type: 3}
+--- !u!1 &781904110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 781904111}
+  - component: {fileID: 781904112}
+  m_Layer: 5
+  m_Name: Cardboard button hint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &781904111
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 781904110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &781904112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 781904110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1101509bbeb24ed9b66026e983ce18c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CourtyardButtonHint
+  graphicOverlay: {fileID: 4800000, guid: 5a24b21dfa3445b5b5fde77ad5939db9, type: 3}
+  textOverlay: {fileID: 4800000, guid: a02a7d8c237544f1962732b55a9aebf1, type: 3}
+  character: {fileID: 229361297}
 --- !u!1 &786267750
 GameObject:
   m_ObjectHideFlags: 0
@@ -4605,14 +4652,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 907292807}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 6.93, y: 1.6, z: 0.87}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.93, y: 1.6, z: -16.42}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 959308593}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &917491170
 GameObject:
   m_ObjectHideFlags: 0
@@ -9437,41 +9484,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 26af1754c5830eb4db1ae2e19882510d, type: 3}
---- !u!1 &781904110
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 781904111}
-  - component: {fileID: 781904112}
-  m_Layer: 5
-  m_Name: Cardboard button hint
-  m_TagString: Untagged
-  m_IsActive: 0
---- !u!4 &781904111
-Transform:
-  m_ObjectHideFlags: 0
-  m_GameObject: {fileID: 781904110}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 0}
---- !u!114 &781904112
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_GameObject: {fileID: 781904110}
-  m_Enabled: 1
-  m_Script: {fileID: 11500000, guid: 1101509bbeb24ed9b66026e983ce18c9, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::CourtyardButtonHint
-  character: {fileID: 229361297}
-  graphicOverlay: {fileID: 4800000, guid: 5a24b21dfa3445b5b5fde77ad5939db9, type: 3}
-  textOverlay: {fileID: 4800000, guid: a02a7d8c237544f1962732b55a9aebf1, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
