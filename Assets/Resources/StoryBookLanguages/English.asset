@@ -115,8 +115,8 @@ MonoBehaviour:
   - key: courtyard.aimGround
     text: Look at the ground
   - key: courtyard.teleport
-    text: Press the right headset button to teleport
+    text: Press the button to teleport
   - key: courtyard.aimCharacter
     text: Look at Snow White
   - key: courtyard.talk
-    text: Press the right headset button to talk
+    text: Press the button to talk
