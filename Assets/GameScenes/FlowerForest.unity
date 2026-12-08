@@ -11395,7 +11395,7 @@ MonoBehaviour:
     - startTime: 5.48
       speaker: {fileID: 0}
   - languageCode: FI
-    originalClip: {fileID: 8300000, guid: 61a20745ac661fc49b7ca0230c6bd213, type: 3}
+    originalClip: {fileID: 8300000, guid: 9cad50d6db3d473469eaeed306e4e081, type: 3}
     translatedClip: {fileID: 8300000, guid: fc444004eeaf3ab41ae5ba58c9d48149, type: 3}
     speakerCues:
     - startTime: 0
@@ -11403,7 +11403,7 @@ MonoBehaviour:
     - startTime: 3.17
       speaker: {fileID: 780500014}
   - languageCode: FI
-    originalClip: {fileID: 8300000, guid: 9cad50d6db3d473469eaeed306e4e081, type: 3}
+    originalClip: {fileID: 8300000, guid: 61a20745ac661fc49b7ca0230c6bd213, type: 3}
     translatedClip: {fileID: 8300000, guid: 49aebdbd2ab4c5045ac20ec7ae24ecb3, type: 3}
     speakerCues: []
 --- !u!4 &516985107
