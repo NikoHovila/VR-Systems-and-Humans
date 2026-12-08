@@ -109,3 +109,11 @@ MonoBehaviour:
     text: Katso kukkaa
   - key: flowers.tilt
     text: Poimi kukka kallistamalla päätä
+  - key: courtyard.aimGround
+    text: Katso maahan
+  - key: courtyard.teleport
+    text: Siirry painamalla lasien oikeaa painiketta
+  - key: courtyard.aimCharacter
+    text: Katso Lumikkia
+  - key: courtyard.talk
+    text: Puhu painamalla lasien oikeaa painiketta
