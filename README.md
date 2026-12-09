@@ -1,41 +1,35 @@
 # StoryBookVR
 
-StoryBookVR opens an illustrated book after the two Cardboard calibration rulers. Choose **Suomi** or **English**, then select **Astu linnanpihalle** or **Enter the courtyard**. A first-time player chooses a language before entering. On a later launch, the book remembers the last choice and lets the player change it.
+StoryBookVR is a complete, narrated Snow White adventure for Android phones and Google Cardboard viewers. Choose English or Finnish, meet Snow White in the castle courtyard, and follow the story through the forests, the dwarfs’ cottage, the mine, and the chambers beneath the castle. Some places change when the story brings you back. Cardboard sign characters move as they speak, and an apple-shaped pointer shows what you can interact with.
 
-![The StoryBookVR opening book in Unity with Finnish selected](Docs/StoryBookStart.png)
+![The illustrated opening book with Finnish selected](Docs/StoryBookStart.png)
 
-## Edit the opening book
+## How to play
 
-Open `Assets/GameScenes/StoryBookStart.unity` in Unity 6000.2.9f1. Expand **Opening spread** in the Hierarchy.
+1. **Open the book.** Follow the two ruler calibration screens. In the opening book, look at **English** or **Suomi** until the gold line fills, then select **Start the game** or **Aloita peli** the same way. The book remembers your language for the next launch.
+2. **Move and talk.** In the courtyard, look at a spot on the walkable ground and press the grey button on the top right of your viewer. To talk to Snow White, aim the apple pointer at her and press the same button. The animated hint shows where to press.
+3. **Pick a flower.** In the Flower Forest, aim at a flower and tilt your head sideways while keeping it in view. The leaf on the apple pointer turns with you. Bring your head upright before picking another flower.
 
-| What you want to change | Where to edit |
+Listen to the narration for your next objective. When a quest marker appears, the leaf on the idle pointer points toward it.
+
+## Build and run on Android
+
+The project uses **Unity 6000.2.9f1** and targets **Android 8.0 (API 26) or later**. You’ll need an Android phone that supports Cardboard head tracking and a viewer with a working trigger button.
+
+1. In Unity Hub, install the project’s Editor version with **Android Build Support**, including the Android SDK, NDK, and OpenJDK. Have Git available so Unity can fetch the Cardboard calibration package on first open.
+2. Open the repository root in Unity. In **File → Build Profiles**, select **Android** and switch to that platform if needed.
+3. Connect the phone with USB debugging enabled, accept the debugging prompt, select the phone as the run device, and choose **Build And Run**.
+
+Keep the two calibration scenes at build indices 0 and 1 and the opening book at index 2. To preview just the opening menu in the Editor, open the [StoryBookStart scene](Assets/GameScenes/StoryBookStart.unity), enter Play Mode, and use the mouse.
+
+## Working on the game
+
+| To change | Where to edit |
 | --- | --- |
-| Book size, position, page colors, borders | The Rect Transforms and Images under **Opening spread** |
-| Castle illustration | The Texture on **Moonlit castle illustration** (Raw Image) |
-| Title, typeface, font size, or button layout | **Title page** and its named children. The choice buttons take their hit area from their Rect Transform when the scene starts. |
-| Button colors, selected tab, or gaze progress line | Each button's **Story Menu Choice** component and its children |
-| Gaze dwell time or destination | **Story Start Menu** on **Opening spread** |
-| Night sky | The scene's skybox material in Lighting settings |
+| Opening book | In **StoryBookStart**, expand **Opening spread**. The **Story Start Menu** component controls gaze dwell time and the destination. Each **Story Menu Choice** controls a button’s appearance. |
+| Story progression | Each location in [GameScenes](Assets/GameScenes) has a **Scene Manager**. Its visit settings connect narration, interactive objects, quest markers, and the next scene. |
+| In-game instructions | The [courtyard button hint](Assets/Scripts/Gameplay/CourtyardButtonHint.cs) and [flower twist hint](Assets/Scripts/Gameplay/FlowerTwisterHint.cs) drive the two animated tutorials. Their text comes from the language assets. |
+| Labels and menu text | Edit the [English](Assets/Resources/StoryBookLanguages/English.asset) and [Finnish](Assets/Resources/StoryBookLanguages/Finnish.asset) entries. **Object Name** supplies gaze labels, and **Localized Text** applies a key to TextMesh Pro text. |
+| Narration and speakers | Scene Managers pair the [English recordings](Assets/Voices) with [Finnish takes](Assets/Äänet). For a recording with multiple speakers, **Speaker Cues** identify which **Voice Reactive Sign** should move at each timestamp. |
 
-Use the mouse in the Editor. On Cardboard, look at a button until the gold line fills. Looking away cancels the dwell. The two calibration scenes must keep build indices 0 and 1 because the installed calibration package uses those indices to control XR. **StoryBookStart** follows at index 2.
-
-## Edit words and add languages
-
-Open `Assets/Resources/StoryBookLanguages` and select **English** or **Finnish**. Each asset has a language code, its name as speakers write it, and a list of keys with translated text. For example, edit the Finnish text for `Curtain` to change every curtain label. The old serialized key `Caudron` displays as **Cauldron** in English and **Pata** in Finnish.
-
-1. To add a language, duplicate **English** in the same folder. Set a unique code such as `SV` and a native name such as **Svenska**.
-2. Keep the keys and translate their text. Preserve format placeholders such as `{0}` and `{1:F1}`. Use a TextMesh Pro font with the characters your translation needs.
-3. Enter Play Mode again. The opening book discovers the asset automatically. **More languages** cycles through pages when the languages outnumber the visible slots. A missing or blank translation falls back to English.
-
-For a new gaze label, add **Object Name** to the object or a parent of its collider. Set **Display Name** to its English label and add that key to the language assets. You can also set a separate **Localization Key** to keep a stable identifier while changing the wording. If neither language asset has the key, the game displays the object's **Display Name**. To localize other TextMesh Pro text, attach **Localized Text** to the same GameObject and enter its key.
-
-## Assign narration later
-
-Both languages initially play the existing scene recordings. To use a Finnish take, select the scene's **Scene Manager** component and add a row under **Optional translated narration**. Enter `FI`, drag the scene's original clip into **Original Clip**, and drag the Finnish take into **Translated Clip**. The project already contains Finnish recordings under `Assets/Äänet` for you to audition. If character signs should change speaker at different moments, fill in that row's **Speaker Cues** using seconds from the start of the translated recording. Other clips continue to use their scene assignments.
-
-## Check on the target device
-
-- Build a fresh Android player and complete the two rulers. Check that the open book is centered and readable in your viewer.
-- Choose **Suomi**, enter the courtyard, and look at the well (**Kaivo**). Try the same route in English (**Well**). A curtain in the cottage reads **Verho** or **Curtain**.
-- Relaunch and check the highlighted language. Try changing it before entering. Confirm that the gold progress line resets when you look away.
-- Listen to a narrated sequence and complete its interaction. Repeat this check if you assign a translated recording with different speaker timings.
+To add a language, duplicate a [language asset](Assets/Resources/StoryBookLanguages), give it a unique code and native name, and translate its entries. Keep placeholders such as `{0}` intact. The opening book discovers the language automatically, and missing translations fall back to English. For dubbed audio, add an override on the relevant Scene Manager with the new language code, original clip, and translated clip. Supply cue times in seconds when speaker changes follow a different rhythm in the dub.
