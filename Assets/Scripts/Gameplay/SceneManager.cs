@@ -251,6 +251,15 @@ public class SceneManager : MonoBehaviour
     public List<GameObject> fourthVisitItemList3HideObjects = new List<GameObject>();
     public List<GameObject> fourthVisitItemList4HideObjects = new List<GameObject>();
 
+    [Header("Ambient sound")]
+    [SerializeField] private AudioClip ambientSound;
+    [SerializeField, Range(0f, 1f), Tooltip("Volume of this scene's looping ambient sound.")]
+    private float ambientVolume = 1f;
+    [SerializeField, Range(0f, 1f), Tooltip("Ambient volume multiplier while narration is playing.")]
+    private float ambientNarrationVolumeMultiplier = 0.2f;
+    [SerializeField, Min(0.01f), Tooltip("How quickly ambient volume fades between levels, in volume units per second.")]
+    private float ambientVolumeFadeSpeed = 2f;
+
     [System.Serializable]
     private class NarrationOverride
     {
@@ -275,6 +284,7 @@ public class SceneManager : MonoBehaviour
     private readonly HashSet<Interactive> currentStepItems = new HashSet<Interactive>();
     private readonly HashSet<Interactive> interactedItems = new HashSet<Interactive>();
     private AudioSource narrationSource;
+    private AudioSource ambientAudioSource;
     private VoiceReactiveSign activeSpeakerSign;
     private Interactive replayNarrationInteractable;
     private AudioClip lastNarrationClip;
@@ -334,10 +344,30 @@ public class SceneManager : MonoBehaviour
         narrationSource = GetComponent<AudioSource>();
         if (narrationSource == null)
             narrationSource = gameObject.AddComponent<AudioSource>();
+
+        if (ambientSound != null)
+        {
+            ambientAudioSource = gameObject.AddComponent<AudioSource>();
+            ambientAudioSource.clip = ambientSound;
+            ambientAudioSource.loop = true;
+            ambientAudioSource.playOnAwake = false;
+            ambientAudioSource.spatialBlend = 0f;
+            ambientAudioSource.volume = ambientVolume;
+        }
     }
 
     private void Update()
     {
+        if (ambientAudioSource != null)
+        {
+            float narrationMultiplier = narrationPlaybackActive ? ambientNarrationVolumeMultiplier : 1f;
+            float targetVolume = ambientVolume * narrationMultiplier;
+            ambientAudioSource.volume = Mathf.MoveTowards(
+                ambientAudioSource.volume,
+                targetVolume,
+                ambientVolumeFadeSpeed * Time.unscaledDeltaTime);
+        }
+
         if (replayNarrationObject == null || replayObjectSpinSpeed <= 0f ||
             replayObjectSpinAxis.sqrMagnitude <= 0f)
             return;
@@ -350,6 +380,9 @@ public class SceneManager : MonoBehaviour
 
     private void Start()
     {
+        if (ambientAudioSource != null)
+            ambientAudioSource.Play();
+
         HideAllQuestMarkers();
         PrepareItemLists();
         PrepareNarrationReplay();

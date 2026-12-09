@@ -11364,6 +11364,10 @@ MonoBehaviour:
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
   fourthVisitItemList4HideObjects: []
+  ambientSound: {fileID: 8300000, guid: a2ae3514e10f47c4788b58c3241605fa, type: 3}
+  ambientVolume: 0.15
+  ambientNarrationVolumeMultiplier: 0.2
+  ambientVolumeFadeSpeed: 2
   replayNarrationObject: {fileID: 1252600945}
   replayObjectSpinSpeed: 15
   replayObjectSpinAxis: {x: 0, y: 1, z: 0}

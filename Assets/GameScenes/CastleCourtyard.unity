@@ -2418,16 +2418,20 @@ MonoBehaviour:
   narratorAudio1: {fileID: 8300000, guid: 46158528e7349c842aa026145b8eb0bb, type: 3}
   narratorAudio2: {fileID: 8300000, guid: c35738351c693554f9494337deabef0d, type: 3}
   narratorAudio3: {fileID: 0}
+  narratorAudio4: {fileID: 0}
   narratorSpeaker1: {fileID: 0}
   narratorSpeaker2: {fileID: 229361298}
   narratorSpeaker3: {fileID: 0}
+  narratorSpeaker4: {fileID: 0}
   narratorSpeakerCues1: []
   narratorSpeakerCues2: []
   narratorSpeakerCues3: []
+  narratorSpeakerCues4: []
   itemList1:
   - {fileID: 229361294}
   itemList2: []
   itemList3: []
+  itemList4: []
   firstVisitItemList1Quest:
     targetObject: {fileID: 229361294}
     markerObject: {fileID: 3320694577452457000}
@@ -2437,33 +2441,44 @@ MonoBehaviour:
   firstVisitItemList3Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
+  firstVisitItemList4Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
   nextScene: MagicMirrorScene
   firstVisitNarration1RevealObjects:
   - {fileID: 781904110}
   firstVisitNarration2RevealObjects: []
   firstVisitNarration3RevealObjects: []
+  firstVisitNarration4RevealObjects: []
   firstVisitNarration1HideObjects: []
   firstVisitNarration2HideObjects: []
   firstVisitNarration3HideObjects: []
+  firstVisitNarration4HideObjects: []
   firstVisitItemList1RevealObjects: []
   firstVisitItemList2RevealObjects: []
   firstVisitItemList3RevealObjects: []
+  firstVisitItemList4RevealObjects: []
   firstVisitItemList1HideObjects:
   - {fileID: 781904110}
   firstVisitItemList2HideObjects: []
   firstVisitItemList3HideObjects: []
+  firstVisitItemList4HideObjects: []
   secondVisitNarratorAudio1: {fileID: 0}
   secondVisitNarratorAudio2: {fileID: 0}
   secondVisitNarratorAudio3: {fileID: 0}
+  secondVisitNarratorAudio4: {fileID: 0}
   secondVisitNarratorSpeaker1: {fileID: 0}
   secondVisitNarratorSpeaker2: {fileID: 0}
   secondVisitNarratorSpeaker3: {fileID: 0}
+  secondVisitNarratorSpeaker4: {fileID: 0}
   secondVisitNarratorSpeakerCues1: []
   secondVisitNarratorSpeakerCues2: []
   secondVisitNarratorSpeakerCues3: []
+  secondVisitNarratorSpeakerCues4: []
   secondVisitItemList1: []
   secondVisitItemList2: []
   secondVisitItemList3: []
+  secondVisitItemList4: []
   secondVisitItemList1Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
@@ -2473,31 +2488,42 @@ MonoBehaviour:
   secondVisitItemList3Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
+  secondVisitItemList4Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
   secondVisitNextScene: 
   secondVisitNarration1RevealObjects: []
   secondVisitNarration2RevealObjects: []
   secondVisitNarration3RevealObjects: []
+  secondVisitNarration4RevealObjects: []
   secondVisitNarration1HideObjects: []
   secondVisitNarration2HideObjects: []
   secondVisitNarration3HideObjects: []
+  secondVisitNarration4HideObjects: []
   secondVisitItemList1RevealObjects: []
   secondVisitItemList2RevealObjects: []
   secondVisitItemList3RevealObjects: []
+  secondVisitItemList4RevealObjects: []
   secondVisitItemList1HideObjects: []
   secondVisitItemList2HideObjects: []
   secondVisitItemList3HideObjects: []
+  secondVisitItemList4HideObjects: []
   thirdVisitNarratorAudio1: {fileID: 0}
   thirdVisitNarratorAudio2: {fileID: 0}
   thirdVisitNarratorAudio3: {fileID: 0}
+  thirdVisitNarratorAudio4: {fileID: 0}
   thirdVisitNarratorSpeaker1: {fileID: 0}
   thirdVisitNarratorSpeaker2: {fileID: 0}
   thirdVisitNarratorSpeaker3: {fileID: 0}
+  thirdVisitNarratorSpeaker4: {fileID: 0}
   thirdVisitNarratorSpeakerCues1: []
   thirdVisitNarratorSpeakerCues2: []
   thirdVisitNarratorSpeakerCues3: []
+  thirdVisitNarratorSpeakerCues4: []
   thirdVisitItemList1: []
   thirdVisitItemList2: []
   thirdVisitItemList3: []
+  thirdVisitItemList4: []
   thirdVisitItemList1Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
@@ -2507,31 +2533,42 @@ MonoBehaviour:
   thirdVisitItemList3Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
+  thirdVisitItemList4Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
   thirdVisitNextScene: 
   thirdVisitNarration1RevealObjects: []
   thirdVisitNarration2RevealObjects: []
   thirdVisitNarration3RevealObjects: []
+  thirdVisitNarration4RevealObjects: []
   thirdVisitNarration1HideObjects: []
   thirdVisitNarration2HideObjects: []
   thirdVisitNarration3HideObjects: []
+  thirdVisitNarration4HideObjects: []
   thirdVisitItemList1RevealObjects: []
   thirdVisitItemList2RevealObjects: []
   thirdVisitItemList3RevealObjects: []
+  thirdVisitItemList4RevealObjects: []
   thirdVisitItemList1HideObjects: []
   thirdVisitItemList2HideObjects: []
   thirdVisitItemList3HideObjects: []
+  thirdVisitItemList4HideObjects: []
   fourthVisitNarratorAudio1: {fileID: 0}
   fourthVisitNarratorAudio2: {fileID: 0}
   fourthVisitNarratorAudio3: {fileID: 0}
+  fourthVisitNarratorAudio4: {fileID: 0}
   fourthVisitNarratorSpeaker1: {fileID: 0}
   fourthVisitNarratorSpeaker2: {fileID: 0}
   fourthVisitNarratorSpeaker3: {fileID: 0}
+  fourthVisitNarratorSpeaker4: {fileID: 0}
   fourthVisitNarratorSpeakerCues1: []
   fourthVisitNarratorSpeakerCues2: []
   fourthVisitNarratorSpeakerCues3: []
+  fourthVisitNarratorSpeakerCues4: []
   fourthVisitItemList1: []
   fourthVisitItemList2: []
   fourthVisitItemList3: []
+  fourthVisitItemList4: []
   fourthVisitItemList1Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
@@ -2541,19 +2578,28 @@ MonoBehaviour:
   fourthVisitItemList3Quest:
     targetObject: {fileID: 0}
     markerObject: {fileID: 0}
+  fourthVisitItemList4Quest:
+    targetObject: {fileID: 0}
+    markerObject: {fileID: 0}
   fourthVisitNextScene: 
   fourthVisitNarration1RevealObjects: []
   fourthVisitNarration2RevealObjects: []
   fourthVisitNarration3RevealObjects: []
+  fourthVisitNarration4RevealObjects: []
   fourthVisitNarration1HideObjects: []
   fourthVisitNarration2HideObjects: []
   fourthVisitNarration3HideObjects: []
+  fourthVisitNarration4HideObjects: []
   fourthVisitItemList1RevealObjects: []
   fourthVisitItemList2RevealObjects: []
   fourthVisitItemList3RevealObjects: []
+  fourthVisitItemList4RevealObjects: []
   fourthVisitItemList1HideObjects: []
   fourthVisitItemList2HideObjects: []
   fourthVisitItemList3HideObjects: []
+  fourthVisitItemList4HideObjects: []
+  ambientSound: {fileID: 8300000, guid: 37d3c014c80793543a32b9492647ff23, type: 3}
+  ambientVolume: 0.06
   replayNarrationObject: {fileID: 1937741643}
   replayObjectSpinSpeed: 15
   replayObjectSpinAxis: {x: 0, y: 1, z: 0}
